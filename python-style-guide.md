@@ -2,9 +2,9 @@ Python Style Guide
 ==================
 The Ladybug Tools Python style guide is the style guide for all Ladybug Tools Python projects. In general, the Ladybug Tools style guide closely follows [PEP 8](https://www.python.org/dev/peps/pep-0008/) with some small differences. 
 
-Docstrings follow [Google's doc stings Style](https://google.github.io/styleguide/pyguide.html?showone=Comments#Comments) which is a modification of [PEP 257](https://www.python.org/dev/peps/pep-0257/).
+Docstrings follow [Google's doc stings Style](https://github.com/google/styleguide/blob/gh-pages/pyguide.md#38-comments-and-docstrings) which is a modification of [PEP 257](https://www.python.org/dev/peps/pep-0257/).
 
-See [Google's Python Style Guide](https://google.github.io/styleguide/pyguide.html#Python_Style_Rules) to review the most important rules.
+See [Google's Python Style Guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md) to review the most important rules.
 
 Following the Style Guide is critical for the success of the project and once you get used to it will improve your overall efficiency. Most of the editors already have plugins to help you test your code against PEP8 or even autopep8 your code. Use them! [Here is the one for atom](https://atom.io/packages/python-autopep8).
 
