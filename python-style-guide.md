@@ -20,3 +20,6 @@ class Alphat(object):
     def internalField(self):  # not internal_field
         # ...
 ```
+#### Naming convention for classes representing file types
+While PEP8 normally recommends CamelCase for class names, acronyms should be kept in uppercase (HTTPWriter and not HttpWriter).  This means all file type objects should be kept in capital letters (ie. EPW and not Epw).
+More information on this precedents can be found here: https://palletsprojects.com/governance/sourcecode/python-styleguide/
