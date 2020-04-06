@@ -1,9 +1,7 @@
-Here's a list of guidelines to follow:
 
-## Docstring basic guideline
+## Docstring basic guidelines
 
 For consistency, always use """triple double quotes""" around docstrings even though the string fits on one line. This makes it easy to later expand it.
-
 
 
 ## Functions and methods
@@ -31,19 +29,26 @@ List each parameter by name. A description should follow the name, and be separa
 
 ### Returns
 
-Describe the type and semantics of the return value.
-
-The format depends on the content and number of the items listed. 
-
-**Single return description with variable name**
-Use `variable_name -- Description`
+Describe the type and semantics of the return value. Its format depends on the content and number of the items listed. 
 
 **Single return description without variable name:**
-Multi-line with same indenting as first line. https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
+If description is a multi-liner all lines use same indenting as first line. https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
   
-
+**Single return description with variable name**
+Use _variable_name -- Description_ format. If description is a multi-liner all lines use same indenting as first line.
  
+**Multiple returns**
 
+Use the following format:
+https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face.html#ladybug_geometry.geometry3d.face.Face3D.extract_rectangle
+
+Notice the omission of colons at the end of the first line.
+
+Notice the indenting after the dash('-') symbol of each item.
+
+Notice the double dash('--') after the variable name.
+
+Multi-line items have descriptions in a separate line and matching the variable name indent.
 
 ## Classes
 
@@ -55,11 +60,11 @@ A one line string literal followed by a blank line.
 If this is a one-liner docstring the closing quotes are on the same line as the opening quotes.
 In multi-line docstrings the summary line may be on the same line as the opening quotes (""") or on the next line. 
 
-### Description section
+### Description
 
 A more elaborate description that may extend multiple lines. 
 
-### Properties section
+### Properties
 
 
 ## Docstring special elements
