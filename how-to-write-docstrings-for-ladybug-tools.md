@@ -43,7 +43,7 @@ Use the following format:
 https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face.html#ladybug_geometry.geometry3d.face.Face3D.extract_rectangle
 
 Key formatting elements:
-* Notice the omission of colons at the end of the first line.
+* Avoid the use of colons at the end of the first line.
 * Indenting of the variable name after the dash symbol ('-').
 * Use double dash('--') after the variable name.
 * Multi-line items have descriptions in a separate line and matching the variable name indent.
