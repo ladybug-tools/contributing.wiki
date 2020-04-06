@@ -10,7 +10,7 @@ Docstrings should have a summary line and optionally a description, an Args sect
 
 ### Summary line
 
-* A one line string literal followed by a blank line. 
+A one line string literal followed by a blank line using the following guidelines:
 
 * If this is a one-liner docstring the closing quotes are on the same line as the opening quotes.
 
@@ -20,12 +20,15 @@ Docstrings should have a summary line and optionally a description, an Args sect
 
 ### Description
 
-* Separated from the summary line with a blank line. This section includes a more elaborate description that may extend multiple lines. 
+Separated from the summary line with a blank line. This section includes: 
 
-* Descriptions can include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
+* A more elaborate description that may extend multiple lines. 
+
+* May include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
 
 
 ### Args
+If your function includes attributes, they should be documented here in an `Args` section using the following guidelines:
 
 * List each argument by name. 
 * A description should follow the name, and be separated by a colon and a space. If the description is too long to fit on a single 80-character line, use a hanging indent of 4 spaces (be consistent with the rest of the file). 
@@ -55,9 +58,9 @@ Key formatting elements:
 
 ## Classes
 
-Classes should have a docstring below the class definition describing the class.
+Classes should have a docstring below the class definition describing the class. Docstring within classes include the following:
 
-* Docstrings within classes should have a summary line and optionally can include a description section. The entire docstring is indented the same as the quotes at its first line.
+* A summary line and optionally a description section. The entire docstring is indented the same as the quotes at its first line.
 
 * If your class has public attributes, they should be documented here in an `Args` section and follow the same formatting as a function's Args section.
 
@@ -66,7 +69,7 @@ Classes should have a docstring below the class definition describing the class.
 
 ### Summary line
 
-* A one line string literal followed by a blank line. 
+A one line string literal followed by a blank line using the following guidelines:
 
 * If this is a one-liner docstring the closing quotes are on the same line as the opening quotes.
 
@@ -74,9 +77,11 @@ Classes should have a docstring below the class definition describing the class.
 
 ### Description
 
-* Separated from the summary line with a blank line. This section includes a more elaborate description that may extend multiple lines. 
+Separated from the summary line with a blank line. This section includes: 
 
-* Descriptions can include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
+* A more elaborate description that may extend multiple lines. 
+
+* May include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
 
 
 ### Args
