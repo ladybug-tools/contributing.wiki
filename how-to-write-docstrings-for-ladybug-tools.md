@@ -10,25 +10,27 @@ Docstrings should have a summary line and optionally a description, an Args sect
 
 ### Summary line
 
-A one line string literal followed by a blank line. 
+* A one line string literal followed by a blank line. 
 
-If this is a one-liner docstring the closing quotes are on the same line as the opening quotes.
+* If this is a one-liner docstring the closing quotes are on the same line as the opening quotes.
 
-In multi-line docstrings the summary line may be on the same line as the opening quotes (""") or on the next line. 
+* In multi-line docstrings the summary line may be on the same line as the opening quotes (""") or on the next line. 
 
-When specifying default values in this section favor 'Default is x' over 'Default: x' due to colons being used in other situations inside sphinx formatting features.
+* When specifying default values in this section favor 'Default is x' over 'Default: x' due to colons being used in other situations inside sphinx formatting features.
 
 ### Description
 
-Separated from the summary line with a blank line. This section includes a more elaborate description that may extend multiple lines. 
+* Separated from the summary line with a blank line. This section includes a more elaborate description that may extend multiple lines. 
 
-Descriptions can include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
+* Descriptions can include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
 
 
 ### Args
 
-List each parameter by name. A description should follow the name, and be separated by a colon and a space. If the description is too long to fit on a single 80-character line, use a hanging indent of 4 spaces (be consistent with the rest of the file). The description should include required type(s).
-
+* List each argument by name. 
+* A description should follow the name, and be separated by a colon and a space. If the description is too long to fit on a single 80-character line, use a hanging indent of 4 spaces (be consistent with the rest of the file). 
+* The description should include required type(s).
+* Argument descriptions can include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
 
 ### Returns
 
@@ -55,22 +57,31 @@ Key formatting elements:
 
 Classes should have a docstring below the class definition describing the class.
 
-Docstrings within classes should have a summary line and optionally can include a description section. The entire docstring is indented the same as the quotes at its first line.
+* Docstrings within classes should have a summary line and optionally can include a description section. The entire docstring is indented the same as the quotes at its first line.
 
-If your class has public attributes, they should be documented here in an `Args` section and follow the same formatting as a function's Args section.
+* If your class has public attributes, they should be documented here in an `Args` section and follow the same formatting as a function's Args section.
 
-If your class has public properties, they should be documented here in an `Properties` section and follow the list format(see lists in 'Docstring special elements').
+* If your class has public properties, they should be documented here in an `Properties` section and follow the list format(see lists in 'Docstring special elements').
 
 
 ### Summary line
 
-A one line string literal followed by a blank line. 
-If this is a one-liner docstring the closing quotes are on the same line as the opening quotes.
-In multi-line docstrings the summary line may be on the same line as the opening quotes (""") or on the next line. 
+* A one line string literal followed by a blank line. 
+
+* If this is a one-liner docstring the closing quotes are on the same line as the opening quotes.
+
+* In multi-line docstrings the summary line may be on the same line as the opening quotes (""") or on the next line. 
 
 ### Description
 
-A more elaborate description that may extend multiple lines. 
+* Separated from the summary line with a blank line. This section includes a more elaborate description that may extend multiple lines. 
+
+* Descriptions can include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
+
+
+### Args
+
+The class `Args` section follows the same formatting as a function's Args section.
 
 ### Properties
 
