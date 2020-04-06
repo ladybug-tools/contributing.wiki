@@ -37,9 +37,10 @@ The format depends on the content and number of the items listed.
 
 * Single return description with variable name: 
 
-Use ''variable_name -- Description''
+Use `variable_name -- Description`
 
 * Single return description without variable name: 
+
 Multi-line with same indenting as first line. https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
   
 
