@@ -8,20 +8,20 @@ For consistency, always use """triple double quotes""" around docstrings even th
 
 ### Functions and methods
 
-Docstrings should have a summary line and optionally a description, a paramters section and a returns section.The entire docstring is indented the same as the quotes at its first line.
-When specifying default values use 'Default is x' instead of 'Default: x' since colons are used in other situations within sphinx formatting features.
+Docstrings should have a summary line and optionally a description, a parameters section and a returns section.The entire docstring is indented the same as the quotes at its first line.
 
 **Summary line**
 
 A one line string literal followed by a blank line. 
 If this is a one-liner docstring the closing quotes are on the same line as the opening quotes.
 In multi-line docstrings the summary line may be on the same line as the opening quotes (""") or on the next line. 
-
+When specifying default values in this section use 'Default is x' instead of 'Default: x' since colons are used in other situations within sphinx formatting features.
 
 **Description**
 
 A more elaborate description that may extend multiple lines. 
-Descriptions can include special formatting elements such as lists, code blocks and literals.
+
+Descriptions can include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
 
 
 **Parameters (Args)**
@@ -32,7 +32,18 @@ List each parameter by name. A description should follow the name, and be separa
 **Returns**
 
 Describe the type and semantics of the return value.
-To avoid the formatting of the return section depends on 
+
+The format depends on the content and number of the items listed. 
+
+* Single return description with variable name: 
+
+Use ''variable_name -- Description''
+
+* Single return description without variable name: 
+Multi-line with same indenting as first line. https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
+  
+
+ 
 
 
 ### Classes
@@ -52,7 +63,7 @@ A more elaborate description that may extend multiple lines.
 **Properties section**
 
 
-### Docstring special format elements
+### Docstring special elements
 
 A number of elements can be included in classes and functions docstrings within any of their sections.
 
