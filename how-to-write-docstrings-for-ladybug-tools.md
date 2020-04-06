@@ -1,12 +1,12 @@
 Here's a list of guidelines to follow:
 
-# Docstring basic guideline
+### Docstring basic guideline
 
 For consistency, always use """triple double quotes""" around docstrings even though the string fits on one line. This makes it easy to later expand it.
 
 
 
-# Functions and methods docstring guidelines
+### Functions and methods docstring guidelines
 
 Docstrings should have a summary line and optionally a description, a paramters section and a returns section.The entire docstring is indented the same as the quotes at its first line.
 When specifying default values use 'Default is x' instead of 'Default: x' since colons are used in other situations within sphinx formatting features.
@@ -34,7 +34,7 @@ Describe the type and semantics of the return value.
 To avoid the formatting of the return section depends on 
 
 
-# Class docstrings guidelines
+### Class docstrings guidelines
 
 Docstrings should have a summary line and a properties section, optionally can include a description section.The entire docstring is indented the same as the quotes at its first line.
 
@@ -51,7 +51,7 @@ A more elaborate description that may extend multiple lines.
 * Properties section
 
 
-# Docstring special format elements
+### Docstring special format elements
 
 A number of elements can be included in classes and functions docstrings within any of their sections.
 
