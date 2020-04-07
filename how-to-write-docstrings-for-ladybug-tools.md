@@ -86,7 +86,7 @@ Example:
 
 **Multiple returns  (tuples / lists / dictionaries)**
 Each of the return items should be listed with their names and follow the following formatting guidelines:
-* In the first line specify the type of data structure and number of elements that contain. Avoid the use of a colon at the end of the line to avoid problems with sphinx autodoc generator.
+* In the first line specify the type of data structure and number of elements that contain. Avoid the use of a colon at the end of the line to avoid conflicts with sphinx autodoc generator.
 * Each item starts with dash symbol ('-') followed by three spaces and variable name.
 * Multi-line items have descriptions in a separate line with a hanging indent of four spaces.
 
@@ -147,22 +147,20 @@ Example:
 
 
 
-List within list:
-
-Example:
+List within list example:
 file:///C:/Users/sgara/Documents/GitHub/honeybee-energy/docs/_build/docs/honeybee_energy.simulation.output.html
+
 
 ### Code-block
 
-**Usage block**
 
-Example:
-
+Usage block example:
 
 
-**Dictionary format example block**
 
-Example:
+
+Dictionary format example block example
+
 
 
 
