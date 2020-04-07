@@ -100,7 +100,7 @@ https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face
 Classes should have a docstring below the class definition describing the class. 
 
 Certain aspects of a class should be documented in special sections: 
-* If your class has public attributes, they should be documented here in an `Args` section. 
+* If your class has public attributes, they should be documented here in an `Args` section and excluded from the `__init__` method. 
 * If your class has public properties, they should be documented here in an `Properties` section.
 
 
@@ -130,7 +130,7 @@ The class `Args` section follows the same formatting as a function's Args sectio
 
 
 ### Properties
-List the public properties names in this section following the list format(see lists in 'Docstring special elements' for more information). No description or property type should be included here.
+List the public properties names in this section following the list format(see lists in 'Docstring special elements' for more information). No description or property type should be included here. If the class in inherited from another class, include public properties present on the parent class.
 
 Example:
 
@@ -174,6 +174,10 @@ Example:
 ### links
 
 Example:
+
+
+
+Multi-line links example:
 
 
 
