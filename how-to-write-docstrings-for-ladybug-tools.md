@@ -1,5 +1,5 @@
 
-## Docstring basic guidelines
+## Basic guidelines
 
 For consistency, always use """triple double quotes""" around docstrings even though the string fits on one line. This makes it easy to later expand it.
 
