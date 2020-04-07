@@ -70,32 +70,32 @@ Example:
 
 Describe the type and semantics of the return value. If the return value is a tuple, list or dictionary, describe each of its items. The format of this section depends on the return type. 
 
-**Single return description without variable name:**
+* **Single return description without variable name:**
 
-If description is a multi-liner, lines use same indenting as first line. https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
+   If description is a multi-liner, lines use same indenting as first line. https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
  
-Example:
+   Example:
 
 
 
-**Single return description with variable name**
+* **Single return description with variable name:**
 
-Use _variable_name -- Description_ format. If description is a multi-liner, lines have same indenting as first line.
+   Use _variable_name -- Description_ format. If description is a multi-liner, lines have same indenting as first line.
 
-Example:
+   Example:
 
 
 
-**Multiple returns  (tuples / lists / dictionaries):**
+* **Multiple returns  (tuples / lists / dictionaries):**
 
-Each of the return items should be listed with their names and follow the formatting guidelines below:
-* In the first line specify the type of data structure and number of elements that contain. Avoid the use of a colon at the end of the line to avoid conflicts with sphinx autodoc generator.
-* Each item starts with dash symbol ('-') followed by three spaces and variable name. 
-* In single-line descriptions use _variable_name -- Description_ format.
-* Multi-line descriptions are located in a separate line with a hanging indent of four spaces.
+   Each of the return items should be listed with their names and follow the formatting guidelines below:
+   * In the first line specify the type of data structure and number of elements that contain. Avoid the use of a colon at the end of the line to avoid conflicts with sphinx autodoc generator.
+   * Each item starts with dash symbol ('-') followed by three spaces and variable name. 
+   * In single-line descriptions use _variable_name -- Description_ format.
+   * Multi-line descriptions are located in a separate line with a hanging indent of four spaces.
 
-Example:
-https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face.html#ladybug_geometry.geometry3d.face.Face3D.extract_rectangle
+   Example:
+   https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face.html#ladybug_geometry.geometry3d.face.Face3D.extract_rectangle
 
 
 
