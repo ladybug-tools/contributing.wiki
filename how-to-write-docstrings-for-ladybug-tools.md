@@ -86,12 +86,13 @@ Example:
 
 
 
-**Multiple returns  (tuples / lists / dictionaries)**
-
+**Multiple returns  (tuples / lists / dictionaries):**
+s
 Each of the return items should be listed with their names and follow the following formatting guidelines:
 * In the first line specify the type of data structure and number of elements that contain. Avoid the use of a colon at the end of the line to avoid conflicts with sphinx autodoc generator.
-* Each item starts with dash symbol ('-') followed by three spaces and variable name.
-* Multi-line items have descriptions in a separate line with a hanging indent of four spaces.
+* Each item starts with dash symbol ('-') followed by three spaces and variable name. 
+* In single-line descriptions use _variable_name -- Description_ format.
+* Multi-line descriptions are located in a separate line with a hanging indent of four spaces.
 
 Example:
 https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face.html#ladybug_geometry.geometry3d.face.Face3D.extract_rectangle
