@@ -88,7 +88,7 @@ Example:
 
 **Multiple returns  (tuples / lists / dictionaries):**
 
-Each of the return items should be listed with their names and follow the following formatting guidelines:
+Each of the return items should be listed with their names and follow the formatting guidelines below:
 * In the first line specify the type of data structure and number of elements that contain. Avoid the use of a colon at the end of the line to avoid conflicts with sphinx autodoc generator.
 * Each item starts with dash symbol ('-') followed by three spaces and variable name. 
 * In single-line descriptions use _variable_name -- Description_ format.
