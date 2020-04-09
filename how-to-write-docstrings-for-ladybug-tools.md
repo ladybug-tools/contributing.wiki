@@ -7,7 +7,10 @@ The entire docstring is indented the same as the quotes at its first line with e
 
 Each section begins with a heading line, which ends with a colon. All sections other than the heading should maintain a hanging indent of four spaces (be consistent within a file). 
 
-### Special characters:
+
+
+**Special characters:**
+
 Escaping special characters use '\' to avoid conflicts with sphinx autodoc.
 
 Example:
