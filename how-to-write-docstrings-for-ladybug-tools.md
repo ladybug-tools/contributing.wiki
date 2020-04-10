@@ -175,21 +175,25 @@ Dictionary format example block example
 
 
 ### Literal block
-There are multiple ways to show syntax-highlighted literal blocks in Sphinx:
+There are multiple ways to show syntax-highlighted literal blocks in a docstring:
 
-* Using reST doctest blocks:
+1) Using reST doctest blocks:
 
-  Example:
+   Literal code blocks (ref) are introduced by ending a paragraph with the special marker ::. The literal block must be indented (and, like all paragraphs, separated from the surrounding ones by blank lines).
 
-  More information on literal blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
+   Example:
+
+   More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
 
 
 
-* Using the code-block directive:
+2) Using the `code-block:: shell directive`:
 
-  Example:
+   Using the `code-block:: shell` directive followed by a literal block that is indented from the former(and, like all paragraphs, separated from the surrounding ones by blank lines).
 
-  More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
+   Example:
+
+   More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
 
 ### links
 
