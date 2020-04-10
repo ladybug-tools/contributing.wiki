@@ -7,7 +7,7 @@ The entire docstring is indented the same as the quotes at its first line with e
 
 Each section begins with a heading line, which ends with a colon. All sections other than the heading should maintain a hanging indent of four spaces (be consistent within a file). 
 
-
+Many of the sections guidelines are extracted from the reStructuredText (reST) markup language and more information can be found  [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html).
 
 **Special characters:**
 
@@ -15,6 +15,7 @@ Escaping special characters use '\' to avoid conflicts with sphinx autodoc.
 
 Example:
 For in-line literal use `\'`
+
 
 
 
@@ -137,7 +138,7 @@ The class `Args` section follows the same formatting as a function's Args sectio
 
 
 ### Properties
-List the public properties names in this section following the list format(see lists in 'Docstring special elements' for more information). No description or property type should be included here. If the class in inherited from another class, include public properties present on the parent class.
+List the class public properties names in this section following the list format (see lists in 'Docstring special elements' for more information). No description or property type should be included here. If the class in inherited from another class, include also the parent's public properties.
 
 Example:
 
@@ -149,14 +150,16 @@ Example:
 A number of elements can be included in classes and functions docstrings within any of their sections.
 
 ### Lists
+To create a list place an asterisk at the start of a paragraph and indent properly. The same goes for numbered lists.
 
 Example:
 
 
 
-List within list example:
+Nested list example:
 file:///C:/Users/sgara/Documents/GitHub/honeybee-energy/docs/_build/docs/honeybee_energy.simulation.output.html
 
+For more information of Lists in reStructuredText click [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#lists-and-quote-like-blocks)
 
 ### Code-block
 
@@ -172,11 +175,21 @@ Dictionary format example block example
 
 
 ### Literal block
+There are multiple ways to show syntax-highlighted literal blocks in Sphinx:
 
-Example:
+* Using reST doctest blocks:
+
+  Example:
+
+  More information on literal blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
 
 
 
+* Using the code-block directive:
+
+  Example:
+
+  More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
 
 ### links
 
