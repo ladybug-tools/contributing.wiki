@@ -1,11 +1,13 @@
 
-## Basic guidelines
+## Overview
 
-For consistency, always use """triple double quotes""" around docstrings even though the string fits on one line. This makes it easy to later expand it.
+A docstring is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the __doc__ special attribute of that object and may be extracted by software tools such as Sphinx.  These software tools will be aware of these conventions, so following them will get you the best results.
 
-The entire docstring is indented the same as the quotes at its first line with exception of nested sections.
+Basic guidelines:
+* For consistency, always use """triple double quotes""" around docstrings even though the string fits on one line. This makes it easy to later expand it.
+* The entire docstring is indented the same as the quotes at its first line with exception of sections.
+* Each section begins with a heading line, which ends with a colon. All sections other than the heading should maintain a hanging indent of four spaces. 
 
-Each section begins with a heading line, which ends with a colon. All sections other than the heading should maintain a hanging indent of four spaces (be consistent within a file). 
 
 Many of the sections guidelines are extracted from the reStructuredText (reST) markup language and more information can be found  [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html).
 
@@ -33,7 +35,8 @@ In this section, “function” means a method, function, or generator.
 
 A docstring should give enough information to write a call to the function without reading the function’s code. 
 
-Certain aspects of a function should be documented in special sections, listed below. These sections can be omitted in cases where the function’s name and signature are informative enough that it can be aptly described using a one-line docstring.
+Certain aspects of a function should be documented in special sections, listed below. These sections can be omitted in cases where the function’s name and signature are informative enough that it can be aptly described using a one-line docstring. The sections used in a function docstring include a summary line, a description, an args section, and a returns section.
+ 
 
 ### Summary line
 
@@ -74,7 +77,7 @@ Example:
 
 Describe the type and semantics of the return value. If the return value is a tuple, list or dictionary, describe each of its items. The format of this section depends on the return type. 
 
-* **Single return description without variable name:**
+* **Single return with description and without variable name:**
 
    If description is a multi-liner, lines use same indenting as first line. https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
  
@@ -82,7 +85,7 @@ Describe the type and semantics of the return value. If the return value is a tu
 
 
 
-* **Single return description with variable name:**
+* **Single return with description and with variable name:**
 
    Use _variable_name -- Description_ format. If description is a multi-liner, lines have same indenting as first line.
 
@@ -93,10 +96,11 @@ Describe the type and semantics of the return value. If the return value is a tu
 * **Multiple returns  (tuples / lists / dictionaries):**
 
    Each of the return items should be listed with their names and follow the formatting guidelines below:
-   * In the first line specify the type of data structure and number of elements that contain. Avoid the use of a colon at the end of the line to avoid conflicts with sphinx autodoc generator.
-   * Each item starts with dash symbol ('-') followed by three spaces and variable name. 
-   * In single-line descriptions use _variable_name -- Description_ format.
-   * Multi-line descriptions are located in a separate line with a hanging indent of four spaces.
+   * In the first line specify the type of data structure and number of elements that it contains. Avoid the use of a colon at the end of the line to avoid conflicts with Sphinx autodoc generator.
+   * Each return item should have a name.
+   * Each item starts with dash symbol ('-') followed by three spaces and item name. 
+   * In single-line descriptions use _return_name -- Description_ format.
+   * Multi-line descriptions should be placed in a separate line with a hanging indent of four spaces.
 
    Example:
    https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face.html#ladybug_geometry.geometry3d.face.Face3D.extract_rectangle
@@ -138,7 +142,11 @@ The class `Args` section follows the same formatting as a function's Args sectio
 
 
 ### Properties
-List the class public properties names in this section following the list format (see lists in 'Docstring special elements' for more information). No description or property type should be included here. If the class in inherited from another class, include also the parent's public properties.
+
+Using the `Properties:` heading list the class public properties as follows: 
+* With a hanging indent of four spaces place an asterisk at the start of each property listed.
+* Only the property names should be listed here, no description or property type should be included. 
+* If the class in inherited from another class, include also the parent's class public properties.
 
 Example:
 
@@ -147,22 +155,22 @@ Example:
 
 ## Docstring special elements
 
-A number of elements can be included in classes and functions docstrings within any of their sections.
+A number of elements can be included in modules, classes and/or functions docstrings. Some of them are described below:
 
 ### Lists
-To create a list place an asterisk at the start of a paragraph and indent properly. The same goes for numbered lists.
+* To create a bulleted list place an asterisk at the start of a paragraph and indent properly. For an enumerated list start a line off with a number or letter followed by a right bracket ")".
+* A list inside a list has a blank line before the first item and a blank line after the last item. Items should be indented four spaces from the parent list item. 
 
 Example:
-
 
 
 Nested list example:
 file:///C:/Users/sgara/Documents/GitHub/honeybee-energy/docs/_build/docs/honeybee_energy.simulation.output.html
 
-For more information of Lists in reStructuredText click [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#lists-and-quote-like-blocks)
+Please see [Lists in reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#lists-and-quote-like-blocks) for detailed descriptions of lists in docstrings.
 
 ### Code-block
-
+For documents that have to show snippets of code in python, the `.. code-block:: python` directive that is given the language of the code snippet:
 
 Usage block example:
 
@@ -177,23 +185,22 @@ Dictionary format example block example
 ### Literal block
 There are multiple ways to show syntax-highlighted literal blocks in a docstring:
 
-1) Using reST doctest blocks:
+1) Using shell directive:
 
-   Literal code blocks (ref) are introduced by ending a paragraph with the special marker ::. The literal block must be indented (and, like all paragraphs, separated from the surrounding ones by blank lines).
+   Using the `.. code-block:: shell` directive followed by an indented literal block and separated from the surrounding paragraphs by blank lines.
+
+   Example:
+
+   More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
+
+2) Using reST doctest blocks:
+
+   Literal code blocks (ref) are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
 
    Example:
 
    More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
 
-
-
-2) Using the `code-block:: shell directive`:
-
-   Using the `code-block:: shell` directive followed by a literal block that is indented from the former(and, like all paragraphs, separated from the surrounding ones by blank lines).
-
-   Example:
-
-   More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
 
 ### links
 
