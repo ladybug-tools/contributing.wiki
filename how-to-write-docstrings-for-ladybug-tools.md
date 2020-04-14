@@ -1,5 +1,5 @@
 
-## Overview
+## 1. Overview
 
 A docstring is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the __doc__ special attribute of that object and may be extracted by software tools such as Sphinx.  These software tools will be aware of these conventions, so following them will get you the best results.
 
@@ -21,7 +21,7 @@ For in-line literal use `\'`
 
 
 
-## Modules
+## 2. Modules
 
 Files should start with a docstring describing the contents and usage of the module.
 
@@ -29,7 +29,7 @@ Example:
 
 
 
-## Functions and methods
+## 3. Functions and methods
 
 In this section, “function” means a method, function, or generator.
 
@@ -38,7 +38,7 @@ A docstring should give enough information to write a call to the function witho
 Certain aspects of a function should be documented in special sections, listed below. These sections can be omitted in cases where the function’s name and signature are informative enough that it can be aptly described using a one-line docstring. The sections used in a function docstring include a summary line, a description, an args section, and a returns section.
  
 
-### Summary line
+### 3.1 Summary line
 
 A one line string literal followed by a blank line using the following guidelines:
 * If this is a one-line docstring the closing quotes are on the same line as the opening quotes.
@@ -49,7 +49,7 @@ Example:
 
 
 
-### Description
+### 3.2 Description
 
 Separated from the summary line with a blank line. This section includes: 
 * A more elaborate description that may extend multiple lines. 
@@ -60,7 +60,7 @@ Example:
 
 
 
-### Args
+### 3.3 Args
 
 If your function includes attributes, they should be documented here in an `Args` section using the following guidelines:
 
@@ -73,7 +73,7 @@ Example:
 
 
 
-### Returns
+### 3.4 Returns
 
 Describe the type and semantics of the return value. If the return value is a tuple, list or dictionary, describe each of its items. The format of this section depends on the return type. 
 
@@ -107,7 +107,7 @@ Describe the type and semantics of the return value. If the return value is a tu
 
 
 
-## Classes
+## 4. Classes
 
 Classes should have a docstring below the class definition describing the class. 
 
@@ -116,7 +116,7 @@ Certain aspects of a class should be documented in special sections:
 * If your class has public properties, they should be documented here in an `Properties` section.
 
 
-### Summary line
+### 4.1 Summary line
 
 A one line string literal followed by a blank line using the following guidelines:
 * If this is a one-line docstring the closing quotes are on the same line as the opening quotes.
@@ -126,7 +126,7 @@ Example:
 
 
 
-### Description
+### 4.2 Description
 
 Separated from the summary line with a blank line. This section includes: 
 * A more elaborate description that may extend multiple lines. 
@@ -136,12 +136,12 @@ Example:
 
 
 
-### Args
+### 4.3 Args
 
 The class `Args` section follows the same formatting as a function's Args section.
 
 
-### Properties
+### 4.4 Properties
 
 Using the `Properties:` heading list the class public properties as follows: 
 * With a hanging indent of four spaces place an asterisk at the start of each property listed.
@@ -153,11 +153,11 @@ Example:
 
 
 
-## Docstring special elements
+## 5. Docstring special elements
 
 A number of elements can be included in modules, classes and/or functions docstrings. Some of them are described below:
 
-### Lists
+### 5.1 Lists
 * To create a bulleted list place an asterisk at the start of a paragraph and indent properly. For an enumerated list start a line off with a number or letter followed by a right bracket ")".
 * A list inside a list has a blank line before the first item and a blank line after the last item. Items should be indented four spaces from the parent list item. 
 
@@ -169,23 +169,27 @@ file:///C:/Users/sgara/Documents/GitHub/honeybee-energy/docs/_build/docs/honeybe
 
 Please see [Lists in reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#lists-and-quote-like-blocks) for detailed descriptions of lists in docstrings.
 
-### Code-block
-For documents that have to show snippets of code in python, the `.. code-block:: python` directive that is given the language of the code snippet:
+### 5.2 Code-block
+For documents that have to show snippets of code, the `.. code-block:: python` directive is used followed by an indented snippet of code and separated from the surrounding paragraphs by blank lines. 
 
-Usage block example:
+Two widely used python snippets are:
 
+* Usage block:
 
+  Used generally in class docstrings to illustrate the class implementation through code examples and interactive sessions.
 
+  Usage block example:
 
-Dictionary format example block example
+* Dictionary description:
 
+  When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block.
 
+  Dictionary argument code-block example:
 
-
-### Literal block
+### 5.3 Literal block
 There are multiple ways to show syntax-highlighted literal blocks in a docstring:
 
-1) Using shell directive:
+**1) Using shell directive:**
 
    Using the `.. code-block:: shell` directive followed by an indented literal block and separated from the surrounding paragraphs by blank lines.
 
@@ -193,7 +197,7 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
 
    More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
 
-2) Using reST doctest blocks:
+**2) Using reST doctest blocks:**
 
    Literal code blocks (ref) are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
 
@@ -202,7 +206,7 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
    More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
 
 
-### links
+### 5.4 links
 
 Example:
 
@@ -212,7 +216,7 @@ Multi-line links example:
 
 
 
-### References
+### 5.5 References
 
 Example:
 
