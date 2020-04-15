@@ -221,17 +221,14 @@ When adding notes such as references using the `Note` section header is recommen
 
 Example:
 
-    def get_extra_radiation(doy, solar_constant=1366.1):
-        """
-        Determine extraterrestrial radiation from day of year (using the spencer method).
+    def zhang_huang_solar(alt, cloud_cover, relative_humidity,
+                          dry_bulb_present, dry_bulb_t3_hrs, wind_speed,
+                          irr_0=1355):
+        """Calculate global horizontal solar irradiance using the Zhang-Huang model.
 
         Note:
-            [1] M. Reno, C. Hansen, and J. Stein, "Global Horizontal Irradiance
-            Clear Sky Models: Implementation and Analysis", Sandia National
-            Laboratories, SAND2012-2389, 2012.
-
-            [2] <http://solardat.uoregon.edu/SolarRadiationBasics.html>, Eqs.
-            SR1 and SR2
+            [1] Zhang, Q.Y. and Huang, Y.J. 2002. "Development of typical year weather files
+            for Chinese locations", LBNL-51436, ASHRAE Transactions, Vol. 108, Part 2.
 
         Args:
 
