@@ -232,7 +232,7 @@ Example:
 
         Args:
 
-Html output:
+Sphinx html page:
 
 ![image](https://user-images.githubusercontent.com/19495783/79374037-1620fe80-7f25-11ea-9394-216319358de0.png)
 
