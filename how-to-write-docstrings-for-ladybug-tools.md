@@ -227,6 +227,11 @@ https://www.ladybug.tools/ladybug/docs/_modules/ladybug/epw.html#EPWFields
 ### 5.5 Notes
 When adding notes such as references using the `Note` section header is recommended.
 
-Example:
+Example code:
+
+![image](https://user-images.githubusercontent.com/19495783/79358852-c5eb7180-7f0f-11ea-97b7-764336221f49.png)
+
+Html output:
+
 ![image](https://user-images.githubusercontent.com/19495783/79357829-853f2880-7f0e-11ea-8421-3db5e8aa1078.png)
 
