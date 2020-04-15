@@ -221,7 +221,19 @@ When adding notes such as references using the `Note` section header is recommen
 
 Example:
 
-![image](https://user-images.githubusercontent.com/19495783/79358852-c5eb7180-7f0f-11ea-97b7-764336221f49.png)
+    def get_extra_radiation(doy, solar_constant=1366.1):
+        """
+        Determine extraterrestrial radiation from day of year (using the spencer method).
+
+        Note:
+            [1] M. Reno, C. Hansen, and J. Stein, "Global Horizontal Irradiance
+            Clear Sky Models: Implementation and Analysis", Sandia National
+            Laboratories, SAND2012-2389, 2012.
+
+            [2] <http://solardat.uoregon.edu/SolarRadiationBasics.html>, Eqs.
+            SR1 and SR2
+
+        Args:
 
 Html output:
 
@@ -233,9 +245,9 @@ Html output:
 **Special characters:**
 Since standard reST inline markups may be used inside docstrings:
 
-* one asterisk: *text* for emphasis (italics),
-* two asterisks: **text** for strong emphasis (boldface)
-* back quotes: ``text`` for code samples.
+* one asterisk: \*text\* for emphasis (italics),
+* two asterisks: \*\*text\*\* for strong emphasis (boldface)
+* back quotes: \`\`text\`\` for code samples.
 
 Example:
 
@@ -243,6 +255,10 @@ Note that if asterisks or backquotes appear in running text they could create a 
 
 Example:
 
-![image](https://user-images.githubusercontent.com/19495783/79363725-457c3f00-7f16-11ea-8dc6-fdc64584822e.png)
+    class Antimatter(Material):
+        """Radiance Antimatter Material.
+
+        Antimatter is a material that can \'subtract\' volumes from other volumes. A ray
+        passing into an antimatter object becomes blind to all the specified modifiers:
 
 
