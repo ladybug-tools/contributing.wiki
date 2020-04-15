@@ -1,5 +1,5 @@
 
-## 1. Overview
+## 1 Overview
 
 A docstring is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the __doc__ special attribute of that object and may be extracted by software tools such as Sphinx.  These software tools will be aware of these conventions, so following them will get you the best results.
 
@@ -21,7 +21,7 @@ For in-line literal use `\'`
 
 
 
-## 2. Modules
+## 2 Modules
 
 Files should start with a docstring describing the contents and usage of the module.
 
@@ -29,7 +29,7 @@ Example:
 
 
 
-## 3. Functions and methods
+## 3 Functions and methods
 
 In this section, “function” means a method, function, or generator.
 
@@ -51,7 +51,7 @@ Example:
 
 ### 3.2 Description
 
-Separated from the summary line with a blank line. This section includes: 
+Separated from the summary line with a blank line, this section includes: 
 * A more elaborate description that may extend multiple lines. 
 * May include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
 
@@ -107,11 +107,11 @@ Describe the type and semantics of the return value. If the return value is a tu
 
 
 
-## 4. Classes
+## 4 Classes
 
 Classes should have a docstring below the class definition describing the class. 
 
-Certain aspects of a class should be documented in special sections: 
+Certain aspects of a class should be documented in special sections as follows: 
 * If your class has public attributes, they should be documented here in an `Args` section and excluded from the `__init__` method. 
 * If your class has public properties, they should be documented here in an `Properties` section.
 
@@ -128,7 +128,7 @@ Example:
 
 ### 4.2 Description
 
-Separated from the summary line with a blank line. This section includes: 
+Separated from the summary line with a blank line, this section includes: 
 * A more elaborate description that may extend multiple lines. 
 * May include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
 
@@ -143,9 +143,9 @@ The class `Args` section follows the same formatting as a function's Args sectio
 
 ### 4.4 Properties
 
-Using the `Properties:` heading list the class public properties as follows: 
-* With a hanging indent of four spaces place an asterisk at the start of each property listed.
-* Only the property names should be listed here, no description or property type should be included. 
+List the class public properties below the `Properties` section header as follows:
+* Use a hanging indent of four spaces and place an asterisk at the start of each property item.
+* Only the property name should be listed, no description or property type should be included. 
 * If the class in inherited from another class, include also the parent's class public properties.
 
 Example:
@@ -153,13 +153,14 @@ Example:
 
 
 
-## 5. Docstring special elements
+## 5 Other formatting elements
 
-A number of elements can be included in modules, classes and/or functions docstrings. Some of them are described below:
+Additional formatting may be used within docstrings in modules, classes and/or functions. Some of these are described below:
 
-### 5.1 Lists
-* To create a bulleted list place an asterisk at the start of a paragraph and indent properly. For an enumerated list start a line off with a number or letter followed by a right bracket ")".
-* A list inside a list has a blank line before the first item and a blank line after the last item. Items should be indented four spaces from the parent list item. 
+### 5.1 List
+To create a bulleted list:
+* Place an asterisk at the start of a paragraph and indent properly. For an enumerated list start a line off with a number or letter followed by a right bracket ")".
+* A list inside a list (such as the `Args` section) should be surrounded by blank lines. Items should be indented four spaces from the parent list item. 
 
 Example:
 
@@ -174,13 +175,13 @@ For documents that have to show snippets of code, the `.. code-block:: python` d
 
 Two widely used python snippets are:
 
-* Usage block:
+* **Usage block:**
 
   Used generally in class docstrings to illustrate the class implementation through code examples and interactive sessions.
 
   Usage block example:
 
-* Dictionary description:
+* **Dictionary description:**
 
   When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block.
 
@@ -189,44 +190,43 @@ Two widely used python snippets are:
 ### 5.3 Literal block
 There are multiple ways to show syntax-highlighted literal blocks in a docstring:
 
-**1) Using shell directive:**
+* **Using shell directive:**
 
-   Using the `.. code-block:: shell` directive followed by an indented literal block and separated from the surrounding paragraphs by blank lines.
+  Using the `.. code-block:: shell` directive followed by an indented literal block and separated from the surrounding paragraphs by blank lines.
 
-   Example:
+  Example:
 
-   More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
+  More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
 
-**2) Using reST doctest blocks:**
+* **Using reST doctest blocks:**
 
-   Literal code blocks (ref) are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
+  Literal code blocks are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
 
-   Example:
+  Example:
 
-   More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
-
-
-### 5.4 links
-
-Example:
+  More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
 
 
+### 5.4 External links
 
-Multi-line links example:
-
-
-
-### 5.5 References
+Including external links does note require any special formatting or directive as seen in the example below. 
 
 Example:
 
 
+Multi-line links:
 
+Note the exception when URLs extend beyond the maximum line length limit. A backlash(\) can be used in those cases to split the address in two lines. *
 
+Example
 
+https://www.ladybug.tools/ladybug/docs/_modules/ladybug/epw.html#EPWFields
 
+* Against google recommendation: https://google.github.io/styleguide/pyguide.html#32-line-length
 
+### 5.5 Notes
+When adding notes such as references using the `Note` section header is recommended.
 
+Example:
+![image](https://user-images.githubusercontent.com/19495783/79357829-853f2880-7f0e-11ea-8421-3db5e8aa1078.png)
 
-
-![image](https://user-images.githubusercontent.com/5567574/76170847-48885080-615c-11ea-8b51-0b1ed064b9b9.png)
