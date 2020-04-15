@@ -237,7 +237,7 @@ Example:
 
 Html output:
 
-<img src="https://user-images.githubusercontent.com/19495783/79357829-853f2880-7f0e-11ea-8421-3db5e8aa1078.png" width="80%">
+![image](https://user-images.githubusercontent.com/19495783/79374037-1620fe80-7f25-11ea-9394-216319358de0.png)
 
 
 ### 5.6 Inline markups
