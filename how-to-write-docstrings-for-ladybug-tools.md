@@ -1,7 +1,7 @@
 
 ## 1 Overview
 
-A docstring is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the __doc__ special attribute of that object and may be extracted by software tools such as Sphinx.  These software tools will be aware of these conventions, so following them will get you the best results.
+A docstring is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the __doc__ special attribute of that object and may be extracted by software tools such as Sphinx.  These software tools will be aware of these conventions, so following them will get you the best results. 
 
 Basic guidelines:
 * For consistency, always use """triple double quotes""" around docstrings even though the string fits on one line. This makes it easy to later expand it.
@@ -10,14 +10,6 @@ Basic guidelines:
 
 
 Many of the sections guidelines are extracted from the reStructuredText (reST) markup language and more information can be found  [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html).
-
-**Special characters:**
-
-Escaping special characters use '\' to avoid conflicts with sphinx autodoc.
-
-Example:
-For in-line literal use `\'`
-
 
 
 
@@ -96,7 +88,7 @@ Describe the type and semantics of the return value. If the return value is a tu
 * **Multiple returns  (tuples / lists / dictionaries):**
 
    Each of the return items should be listed with their names and follow the formatting guidelines below:
-   * In the first line specify the type of data structure and number of elements that it contains. Avoid the use of a colon at the end of the line to avoid conflicts with Sphinx autodoc generator.
+   * In the first line specify the type of data structure and number of elements that it contains. Omit the use a colon at the end of the line to avoid conflicts with Sphinx autodoc generator.
    * Each return item should have a name.
    * Each item starts with dash symbol ('-') followed by three spaces and item name. 
    * In single-line descriptions use _return_name -- Description_ format.
@@ -153,14 +145,14 @@ Example:
 
 
 
-## 5 Other formatting elements
+## 5 Other formatting markups
 
 Additional formatting may be used within docstrings in modules, classes and/or functions. Some of these are described below:
 
 ### 5.1 List
 To create a bulleted list:
 * Place an asterisk at the start of a paragraph and indent properly. For an enumerated list start a line off with a number or letter followed by a right bracket ")".
-* A list inside a list (such as the `Args` section) should be surrounded by blank lines. Items should be indented four spaces from the parent list item. 
+* A nested list (such as inside the `Args` section) should be surrounded by blank lines. Items should be indented four spaces from the parent list item.
 
 Example:
 
@@ -227,11 +219,30 @@ https://www.ladybug.tools/ladybug/docs/_modules/ladybug/epw.html#EPWFields
 ### 5.5 Notes
 When adding notes such as references using the `Note` section header is recommended.
 
-Example code:
+Example:
 
 ![image](https://user-images.githubusercontent.com/19495783/79358852-c5eb7180-7f0f-11ea-97b7-764336221f49.png)
 
 Html output:
 
-![image](https://user-images.githubusercontent.com/19495783/79357829-853f2880-7f0e-11ea-8421-3db5e8aa1078.png)
+<img src="https://user-images.githubusercontent.com/19495783/79357829-853f2880-7f0e-11ea-8421-3db5e8aa1078.png" width="60%">
+
+
+### 5.6 Inline markups
+
+**Special characters:**
+Since standard reST inline markups may be used inside docstrings:
+
+* one asterisk: *text* for emphasis (italics),
+* two asterisks: **text** for strong emphasis (boldface)
+* back quotes: ``text`` for code samples.
+
+Example:
+
+Note that if asterisks or backquotes appear in running text they could create a conflict with Sphinx autodoc generator and should be escaped with a backslash.
+
+Example:
+
+![image](https://user-images.githubusercontent.com/19495783/79363725-457c3f00-7f16-11ea-8dc6-fdc64584822e.png)
+
 
