@@ -246,16 +246,7 @@ Since standard reST inline markups may be used inside docstrings:
 * two asterisks: \*\*text\*\* for strong emphasis (boldface)
 * back quotes: \`\`text\`\` for code samples.
 
-Example:
 
-Note that if asterisks or backquotes appear in running text they could create a conflict with Sphinx autodoc generator and should be escaped with a backslash.
-
-Example:
-
-    class Antimatter(Material):
-        """Radiance Antimatter Material.
-
-        Antimatter is a material that can \'subtract\' volumes from other volumes. A ray
-        passing into an antimatter object becomes blind to all the specified modifiers:
+Note that if asterisks or backquotes appear in running text they could create a conflict with Sphinx autodoc generator and should be escaped with a backslash. Example:  `Antimatter is a material that can \'subtract\' volumes from other volumes.`
 
 
