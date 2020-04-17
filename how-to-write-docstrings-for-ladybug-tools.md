@@ -173,11 +173,56 @@ Two widely used python snippets are:
 
   Usage block example:
 
+      @classmethod
+      def from_date_time_string(cls, datetime_string, leap_year=False):
+          """Create Ladybug DateTime from a DateTime string.
+
+          Args:
+              datetime_string: A text string representing a DateTime
+                  (ie. "21 Jun 12:00")
+              leap_year: Boolean to note whether the Date Time is a part of a
+                  leap year. Default: False.
+
+          Usage:
+
+          .. code-block:: python
+
+              dt = DateTime.from_date_time_string("31 Dec 12:00")
+          """
+
+  Html page:
+
+  ![image](https://user-images.githubusercontent.com/19495783/79593647-c881ce80-80a9-11ea-98c8-ca198cd6b638.png)
 * **Dictionary description:**
 
-  When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block.
+  When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below:
 
-  Dictionary argument code-block example:
+        @classmethod
+        def from_dict(cls, data):
+            """Create a ElectricEquipment object from a dictionary.
+
+            Note that the dictionary must be a non-abridged version for this classmethod
+            to work.
+
+            Args:
+                data: A ElectricEquipment dictionary in following the format below.
+
+            .. code-block:: python
+
+                {
+                "type": 'ElectricEquipment',
+                "name": 'Open Office Equipment',
+                "watts_per_area": 5, # equipment watts per square meter of floor area
+                "schedule": {}, # ScheduleRuleset/ScheduleFixedInterval dictionary
+                "radiant_fraction": 0.3, # fraction of heat that is long wave radiant
+                "latent_fraction": 0, # fraction of heat that is latent
+                "lost_fraction": 0 # fraction of heat that is lost
+                }
+            """
+
+  Html page:
+
+  ![image](https://user-images.githubusercontent.com/19495783/79592618-388f5500-80a8-11ea-85a2-3406ecb5f0db.png)
 
 ### 5.3 Literal block
 There are multiple ways to show syntax-highlighted literal blocks in a docstring:
@@ -201,7 +246,7 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
         a point lies perfectly on the edge of the polygon so it assesses whether
         ...
 
-Sphinx html page:
+Html page:
 
 ![image](https://user-images.githubusercontent.com/19495783/79589959-3deaa080-80a4-11ea-944b-41c90d266fef.png)
 
@@ -227,7 +272,9 @@ Sphinx html page:
     All Data Collections in this module have the ability to:
     ...
 
+Html page:
 
+![image](https://user-images.githubusercontent.com/19495783/79591670-d7b34d00-80a6-11ea-9c65-d53cc66ae01a.png)
 
   More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
 
@@ -247,7 +294,7 @@ Including external links does note require any special formatting with the excep
     /climate-calculations.html#energyplus-sky-temperature-calculation
             """
 
-Sphinx html page:
+Html page:
 
 ![image](https://user-images.githubusercontent.com/19495783/79588077-6a50ed80-80a1-11ea-9e24-76ea0723a94d.png)
 
@@ -267,7 +314,7 @@ When adding notes such as references using the `Note` section header is recommen
 
         Args:
 
-Sphinx html page:
+Html page:
 
 ![image](https://user-images.githubusercontent.com/19495783/79374037-1620fe80-7f25-11ea-9394-216319358de0.png)
 
