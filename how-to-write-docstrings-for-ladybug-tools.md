@@ -186,7 +186,24 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
 
   Using the `.. code-block:: shell` directive followed by an indented literal block and separated from the surrounding paragraphs by blank lines.
 
-  Example:
+        ...
+        This is suitable for nearly all practical purposes and the only cases
+        that could yield an incorrect result are when a point is co-linear with
+        two or more polygon edges along the X vector like so:
+
+        .. code-block:: shell
+
+             _____     _____     _____
+            |  .  |___|     |___|     |
+            |_________________________|
+
+        While this method covers most fringe cases, it will not test for whether
+        a point lies perfectly on the edge of the polygon so it assesses whether
+        ...
+
+Sphinx html page:
+
+![image](https://user-images.githubusercontent.com/19495783/79589959-3deaa080-80a4-11ea-944b-41c90d266fef.png)
 
   More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
 
@@ -194,32 +211,50 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
 
   Literal code blocks are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
 
-  Example:
+"""Ladybug Data Collections.
+
+    Collections have the following inheritance structure::
+    
+                                 Base
+               ___________________|__________________
+              |             |           |            |
+            Hourly        Daily     Monthly     MonthlyPerHour
+        Discontinuous
+              |
+            Hourly
+          Continuous
+
+    All Data Collections in this module have the ability to:
+    ...
+
+
 
   More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
 
 
 ### 5.4 External links
 
-Including external links does note require any special formatting or directive as seen in the example below. 
+Including external links does note require any special formatting with the exception of URLs that extend beyond the maximum line length limit. A backlash('\') can be used in those cases to split the address in two lines. Note there is no indentation in the second line.(*)
 
-Example:
+        @property
+        def sky_temperature(self):
+            """Return annual Sky Temperature as a Ladybug Data Collection.
 
+            This value in degrees Celsius is derived from the Horizontal Infrared
+            Radiation Intensity in Wh/m2. It represents the long wave radiant
+            temperature of the sky
+            Read more at: https://bigladdersoftware.com/epx/docs/8-9/engineering-reference\
+    /climate-calculations.html#energyplus-sky-temperature-calculation
+            """
 
-Multi-line links:
+Sphinx html page:
 
-Note the exception when URLs extend beyond the maximum line length limit. A backlash(\) can be used in those cases to split the address in two lines. *
+![image](https://user-images.githubusercontent.com/19495783/79588077-6a50ed80-80a1-11ea-9e24-76ea0723a94d.png)
 
-Example
-
-https://www.ladybug.tools/ladybug/docs/_modules/ladybug/epw.html#EPWFields
-
-* Against google recommendation: https://google.github.io/styleguide/pyguide.html#32-line-length
+(*) Against google recommendation: https://google.github.io/styleguide/pyguide.html#32-line-length
 
 ### 5.5 Notes
 When adding notes such as references using the `Note` section header is recommended.
-
-Example:
 
     def zhang_huang_solar(alt, cloud_cover, relative_humidity,
                           dry_bulb_present, dry_bulb_t3_hrs, wind_speed,
