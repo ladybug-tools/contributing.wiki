@@ -278,6 +278,7 @@ Two widely used python snippets are:
   Html page:
 
   ![image](https://user-images.githubusercontent.com/19495783/79593647-c881ce80-80a9-11ea-98c8-ca198cd6b638.png)
+
 * **Dictionary description:**
 
   When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below.
@@ -335,9 +336,9 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
         a point lies perfectly on the edge of the polygon so it assesses whether
         ...
 
-Html page:
+  Html page:
 
-![image](https://user-images.githubusercontent.com/19495783/79589959-3deaa080-80a4-11ea-944b-41c90d266fef.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79589959-3deaa080-80a4-11ea-944b-41c90d266fef.png)
 
   More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
 
@@ -345,9 +346,9 @@ Html page:
 
   Literal code blocks are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
 
-"""Ladybug Data Collections.
+      """Ladybug Data Collections.
 
-    Collections have the following inheritance structure::
+      Collections have the following inheritance structure::
     
                                  Base
                ___________________|__________________
@@ -358,12 +359,12 @@ Html page:
             Hourly
           Continuous
 
-    All Data Collections in this module have the ability to:
-    ...
+      All Data Collections in this module have the ability to:
+      ...
 
-Html page:
+  Html page:
 
-![image](https://user-images.githubusercontent.com/19495783/79591670-d7b34d00-80a6-11ea-9c65-d53cc66ae01a.png)
+ ![image](https://user-images.githubusercontent.com/19495783/79591670-d7b34d00-80a6-11ea-9c65-d53cc66ae01a.png)
 
   More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
 
