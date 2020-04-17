@@ -195,7 +195,10 @@ Two widely used python snippets are:
   ![image](https://user-images.githubusercontent.com/19495783/79593647-c881ce80-80a9-11ea-98c8-ca198cd6b638.png)
 * **Dictionary description:**
 
-  When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below:
+  When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below.
+
+  Note:
+  Avoid ending the previous line with colon to avoid conflicts with Sphinx autodoc generator.
 
         @classmethod
         def from_dict(cls, data):
@@ -205,7 +208,7 @@ Two widely used python snippets are:
             to work.
 
             Args:
-                data: A ElectricEquipment dictionary in following the format below.
+                data: A ElectricEquipment dictionary following the format below. (<- a colon here will affect the html output)
 
             .. code-block:: python
 
