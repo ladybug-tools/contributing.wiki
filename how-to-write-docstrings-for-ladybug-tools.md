@@ -294,8 +294,8 @@ Two widely used python snippets are:
             to work.
 
             Args:
-                data: A ElectricEquipment dictionary following the format below. (<- a colon here
-                      will affect the html output)
+                data: A ElectricEquipment dictionary following the format below. (<- a colon
+                      here will affect the html output)
 
             .. code-block:: python
 
