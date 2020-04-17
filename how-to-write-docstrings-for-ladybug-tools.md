@@ -9,7 +9,7 @@ Basic guidelines:
 * Each section begins with a heading line, which ends with a colon. All sections other than the heading should maintain a hanging indent of four spaces. 
 
 
-Many of the sections guidelines are extracted from the reStructuredText (reST) markup language and more information can be found  [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html).
+Many of the sections guidelines are extracted from the reStructuredText (reST) markup language. More information can be found  [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html).
 
 
 
