@@ -232,7 +232,7 @@ In a nested list:
 
                 Available models include the following:
 
-                *   'simple' - secant(apparent altitude angle) - Note that this gives -inf at altitude=0
+                *   'simple' - secant(apparent altitude angle) - this gives -inf at altitude=0
                 *   'kasten1966' - See reference [1] - requires apparent sun altitude
                 *   'youngirvine1967' - See reference [2] - requires true sun altitude
                 *   'kastenyoung1989' - See reference [3] - requires apparent sun altitude
