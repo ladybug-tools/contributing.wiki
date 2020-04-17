@@ -155,7 +155,7 @@ To create a bulleted list:
 * Multi-line items separated by an empty line is recommended.
 * A nested list (such as inside the `Args` section) should be surrounded by blank lines. Items should be indented four spaces from the parent list item.
 
-Inside a function description:
+**Inside a function description:**
 
     @classmethod
     def from_missing_values(cls, is_leap_year=False):
@@ -187,7 +187,7 @@ Html page:
 
 ![image](https://user-images.githubusercontent.com/19495783/79598044-49909400-80b1-11ea-9ee6-2cca0afca451.png)
 
-With multi-line items:
+**With multi-line items:**
 
     def validate_analysis_period(self):
         """Get a collection where the header analysis_period aligns with datetimes.
@@ -218,7 +218,7 @@ Html page:
 
 ![image](https://user-images.githubusercontent.com/19495783/79599379-5f06bd80-80b3-11ea-9081-a452eb3559bf.png)
 
-In a nested list:
+**Nested list:**
 
     ...
     Args:
@@ -257,8 +257,6 @@ Two widely used python snippets are:
 * **Usage block:**
 
   Used generally in class docstrings to illustrate the class implementation through code examples and interactive sessions.
-
-  Usage block example:
 
       @classmethod
       def from_date_time_string(cls, datetime_string, leap_year=False):
