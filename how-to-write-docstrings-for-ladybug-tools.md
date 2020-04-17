@@ -230,15 +230,15 @@ In a nested list:
             required. Apparent altitude angles must be calculated at sea level.
         model: string, default 'kastenyoung1989'
 
-                Available models include the following:
+            Available models include the following:
 
-                *   'simple' - secant(apparent altitude angle) - this gives -inf at altitude=0
-                *   'kasten1966' - See reference [1] - requires apparent sun altitude
-                *   'youngirvine1967' - See reference [2] - requires true sun altitude
-                *   'kastenyoung1989' - See reference [3] - requires apparent sun altitude
-                *   'gueymard1993' - See reference [4] - requires apparent sun altitude
-                *   'young1994' - See reference [5] - requries true sun altitude
-                *   'pickering2002' - See reference [6] - requires apparent sun altitude
+            *   'simple' - secant(apparent altitude angle) - this gives -inf at altitude=0
+            *   'kasten1966' - See reference [1] - requires apparent sun altitude
+            *   'youngirvine1967' - See reference [2] - requires true sun altitude
+            *   'kastenyoung1989' - See reference [3] - requires apparent sun altitude
+            *   'gueymard1993' - See reference [4] - requires apparent sun altitude
+            *   'young1994' - See reference [5] - requries true sun altitude
+            *   'pickering2002' - See reference [6] - requires apparent sun altitude
 
     Returns:
     ...
