@@ -151,14 +151,108 @@ Additional formatting may be used within docstrings in modules, classes and/or f
 
 ### 5.1 List
 To create a bulleted list:
-* Place an asterisk at the start of a paragraph and indent properly. For an enumerated list start a line off with a number or letter followed by a right bracket ")".
+* Place an asterisk at the start of a paragraph and indent properly. For an enumerated list start a line off with a number or letter followed by a right bracket ")". 
+* Multi-line items separated by an empty line is recommended.
 * A nested list (such as inside the `Args` section) should be surrounded by blank lines. Items should be indented four spaces from the parent list item.
 
-Example:
+Inside a function description:
 
+    @classmethod
+    def from_missing_values(cls, is_leap_year=False):
+        """Initalize an EPW object with all data missing or empty.
 
-Nested list example:
-file:///C:/Users/sgara/Documents/GitHub/honeybee-energy/docs/_build/docs/honeybee_energy.simulation.output.html
+        Note that this classmethod is intended for workflows where one plans
+        to set all of the data within the EPW object.  The EPW file written
+        out from the use of this method is not simulate-abe or useful since
+        all hourly data slots just possess the missing value for that data
+        type. To obtain a EPW that is simulate-able in EnergyPlus, one must
+        at least set the following properties:
+
+        * location
+        * dry_bulb_temperature
+        * dew_point_temperature
+        * relative_humidity
+        * atmospheric_station_pressure
+        * direct_normal_radiation
+        * diffuse_horizontal_radiation
+        * wind_direction
+        * wind_speed
+        * total_sky_cover
+        * opaque_sky_cover or horizontal_infrared_radiation_intensity
+
+        Args:
+            is_leap_year: A boolean to set whether the EPW object is for a leap year.
+
+Html page:
+
+![image](https://user-images.githubusercontent.com/19495783/79598044-49909400-80b1-11ea-9ee6-2cca0afca451.png)
+
+With multi-line items:
+
+    def validate_analysis_period(self):
+        """Get a collection where the header analysis_period aligns with datetimes.
+
+        This means that checks for five criteria will be performed:
+
+        1)  All datetimes in the data collection are in chronological order starting
+            from the analysis_period start hour to the end hour.
+
+        2)  No duplicate datetimes exist in the data collection.
+
+        3)  There are no datetimes that lie outside of the analysis_period time range.
+
+        4)  There are no datetimes that do not align with the analysis_period
+            timestep.
+
+        5)  Datetimes for February 29th are excluded if is_leap_year is False on
+            the analysis_period.
+
+        Note that there is no need to run this check any time that a discontinous
+        data collection has been derived from a continuous one or when the
+        validated_a_period attribute of the collection is True.  Furthermore, most
+        methods on this data collection will still run without a validated
+        analysis_period.
+        """
+
+Html page:
+
+![image](https://user-images.githubusercontent.com/19495783/79599379-5f06bd80-80b3-11ea-9081-a452eb3559bf.png)
+
+In a nested list:
+
+    ...
+    Args:
+        altitude: numeric
+            Altitude angle of the sun in degrees. Note that some models use
+            the apparent (refraction corrected) altitude angle, and some
+            models use the true (not refraction-corrected) altitude angle. See
+            model descriptions to determine which type of altitude angle is
+            required. Apparent altitude angles must be calculated at sea level.
+        model: string, default 'kastenyoung1989'
+
+                Available models include the following:
+
+                *   'simple' - secant(apparent altitude angle) -
+                    Note that this gives -inf at altitude=0
+                *   'kasten1966' - See reference [1] -
+                    requires apparent sun altitude
+                *   'youngirvine1967' - See reference [2] -
+                    requires true sun altitude
+                *   'kastenyoung1989' - See reference [3] -
+                    requires apparent sun altitude
+                *   'gueymard1993' - See reference [4] -
+                    requires apparent sun altitude
+                *   'young1994' - See reference [5] -
+                    requries true sun altitude
+                *   'pickering2002' - See reference [6] -
+                    requires apparent sun altitude
+
+    Returns:
+    ...
+
+Html page:
+
+![image](https://user-images.githubusercontent.com/19495783/79600570-5c0ccc80-80b5-11ea-859a-35d82e26490a.png)
 
 Please see [Lists in reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#lists-and-quote-like-blocks) for detailed descriptions of lists in docstrings.
 
@@ -198,7 +292,7 @@ Two widely used python snippets are:
   When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below.
 
   Note:
-  Avoid ending the previous line with colon to avoid conflicts with Sphinx autodoc generator.
+  Avoid ending the previous line with a colon to avoid conflicts with Sphinx autodoc generator.
 
         @classmethod
         def from_dict(cls, data):
@@ -208,7 +302,8 @@ Two widely used python snippets are:
             to work.
 
             Args:
-                data: A ElectricEquipment dictionary following the format below. (<- a colon here will affect the html output)
+                data: A ElectricEquipment dictionary following the format below. (<- a colon here
+                      will affect the html output)
 
             .. code-block:: python
 
