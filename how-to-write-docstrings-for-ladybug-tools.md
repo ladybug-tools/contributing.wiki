@@ -560,13 +560,18 @@ _Html_
 
 Standard reST inline markups listed below may be used inside docstrings:
 
-* one asterisk: *text* for emphasis (italics),
-* two asterisks: **text** for strong emphasis (boldface)
-* back quotes: ``text`` for code samples.
+* one asterisk: \*text\* for emphasis (**italics**),
+* two asterisks: \*\*text\*\* for strong emphasis (**boldface**)
+* back quotes: \`\`text\`\` for ``code samples``.
 
 
 Note that if asterisks, quotes or backquotes appear in running text they could create a conflict with Sphinx autodoc generator and should be escaped with a backslash as shown below: 
 
-  `Antimatter is a material that can \'subtract\' volumes from other volumes.`
+
+_Antimatter is a material that can \\'subtract\\' volumes from other volumes._ 
+
+Will render in html as: 
+
+`Antimatter is a material that can 'subtract' volumes from other volumes.`
 
 
