@@ -134,7 +134,7 @@ _**Example 1**_
     class AlignmentTypes(object):
         """Enumeration of text alignment types."""
 
-_Html page_
+_Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79777141-d1baa780-8304-11ea-8035-8e125b7c4384.png)
 
@@ -159,7 +159,7 @@ _**Example 2**_
             * year
         """
 
-_Html page_
+_Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79774038-417a6380-8300-11ea-8f73-6de62cbfe38c.png)
 
@@ -215,7 +215,7 @@ _**Example 3**_
         wide spacing).
         """
 
-_Html page_
+_Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79775802-c6667c80-8302-11ea-98b8-670c216a4a2d.png)
 
@@ -266,7 +266,7 @@ _**Example 4**_
             * summary_reports
         """
 
-_Html page_
+_Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79775187-e3e71680-8301-11ea-812e-af2d6a7d2a3d.png)
 
@@ -312,7 +312,7 @@ _**Example 1: Inside a function description**_
         Args:
             is_leap_year: A boolean to set whether the EPW object is for a leap year.
 
-_Html page_
+_Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79598044-49909400-80b1-11ea-9ee6-2cca0afca451.png)
 
@@ -345,7 +345,7 @@ _**Example 2: With multi-line items**_
         analysis_period.
         """
 
-_Html page_
+_Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79599379-5f06bd80-80b3-11ea-9081-a452eb3559bf.png)
 
@@ -376,7 +376,7 @@ _**Example 3: Nested list**_
     Returns:
     ...
 
-_Html page_
+_Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79600570-5c0ccc80-80b5-11ea-859a-35d82e26490a.png)
 
@@ -412,7 +412,7 @@ Two widely used python snippets are:
               dt = DateTime.from_date_time_string("31 Dec 12:00")
           """
 
-  _Html page_
+  _Html_
 
     ![image](https://user-images.githubusercontent.com/19495783/79593647-c881ce80-80a9-11ea-98c8-ca198cd6b638.png)
 
@@ -450,7 +450,7 @@ Two widely used python snippets are:
                 }
             """
 
-  _Html page_
+  _Html_
 
     ![image](https://user-images.githubusercontent.com/19495783/79592618-388f5500-80a8-11ea-85a2-3406ecb5f0db.png)
 
@@ -479,7 +479,7 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
         a point lies perfectly on the edge of the polygon so it assesses whether
         ...
 
-  _Html page_
+  _Html_
 
     ![image](https://user-images.githubusercontent.com/19495783/79589959-3deaa080-80a4-11ea-944b-41c90d266fef.png)
 
@@ -507,7 +507,7 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
       All Data Collections in this module have the ability to:
       ...
 
-  _Html page_
+  _Html_
 
     ![image](https://user-images.githubusercontent.com/19495783/79591670-d7b34d00-80a6-11ea-9c65-d53cc66ae01a.png)
 
@@ -531,7 +531,7 @@ _**Example**_
     /climate-calculations.html#energyplus-sky-temperature-calculation
             """
 
-_Html page_
+_Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79588077-6a50ed80-80a1-11ea-9e24-76ea0723a94d.png)
 
@@ -554,7 +554,7 @@ _**Example**_
 
         Args:
 
-_Html page_
+_Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79374037-1620fe80-7f25-11ea-9394-216319358de0.png)
 
