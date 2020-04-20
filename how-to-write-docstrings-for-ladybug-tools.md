@@ -81,12 +81,12 @@ Describe the type and semantics of the return value. If the return value is a tu
 
 ### 3.5 Examples of function docstrings
 
-*Example 1: Single return with description and without variable name*
+***Example 1: Single return with description and without variable name***
 
 
 https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
 
-*Example 2: Multiple returns*
+***Example 2: Multiple returns***
 
 https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face.html#ladybug_geometry.geometry3d.face.Face3D.extract_rectangle
 
@@ -129,19 +129,19 @@ List the class public properties below the `Properties` section header as follow
 
 ### 4.5 Examples of class docstrings
 
-**Example 1**
+_**Example 1**_
 
     class AlignmentTypes(object):
         """Enumeration of text alignment types."""
 
-Html page
+_Html page_
 
   ![image](https://user-images.githubusercontent.com/19495783/79777141-d1baa780-8304-11ea-8035-8e125b7c4384.png)
 
 
 
 
-**Example 2**
+_**Example 2**_
 
     class Date(date):
         """Ladybug Date.
@@ -159,14 +159,14 @@ Html page
             * year
         """
 
-Html page
+_Html page_
 
   ![image](https://user-images.githubusercontent.com/19495783/79774038-417a6380-8300-11ea-8f73-6de62cbfe38c.png)
 
 
 
 
-**Example 3**
+_**Example 3**_
 
     class Brighttext(Pattern):
         """Radiance Brighttext Pattern.
@@ -215,14 +215,14 @@ Html page
         wide spacing).
         """
 
-Html page
+_Html page_
 
   ![image](https://user-images.githubusercontent.com/19495783/79775802-c6667c80-8302-11ea-98b8-670c216a4a2d.png)
 
 
 
 
-**Example 4**
+_**Example 4**_
 
     class SimulationOutput(object):
         """Object to hold EnergyPlus simulation outputs.
@@ -266,7 +266,7 @@ Html page
             * summary_reports
         """
 
-Html page
+_Html page_
 
   ![image](https://user-images.githubusercontent.com/19495783/79775187-e3e71680-8301-11ea-812e-af2d6a7d2a3d.png)
 
@@ -284,7 +284,7 @@ To create a bulleted list:
 * Multi-line items separated by an empty line is recommended.
 * A nested list (such as inside the `Args` section) should be surrounded by blank lines. Items should be indented four spaces from the parent list item.
 
-**Inside a function description:**
+_**Example 1: Inside a function description:**_
 
     @classmethod
     def from_missing_values(cls, is_leap_year=False):
@@ -314,9 +314,9 @@ To create a bulleted list:
 
 Html page:
 
-![image](https://user-images.githubusercontent.com/19495783/79598044-49909400-80b1-11ea-9ee6-2cca0afca451.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79598044-49909400-80b1-11ea-9ee6-2cca0afca451.png)
 
-**With multi-line items:**
+_**Example 2: With multi-line items:**_
 
     def validate_analysis_period(self):
         """Get a collection where the header analysis_period aligns with datetimes.
@@ -343,11 +343,12 @@ Html page:
         analysis_period.
         """
 
-Html page:
+_Html page_
 
-![image](https://user-images.githubusercontent.com/19495783/79599379-5f06bd80-80b3-11ea-9081-a452eb3559bf.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79599379-5f06bd80-80b3-11ea-9081-a452eb3559bf.png)
 
-**Nested list:**
+
+_**Example 3: Nested list**_
 
     ...
     Args:
@@ -372,9 +373,9 @@ Html page:
     Returns:
     ...
 
-Html page:
+_Html page_
 
-![image](https://user-images.githubusercontent.com/19495783/79600570-5c0ccc80-80b5-11ea-859a-35d82e26490a.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79600570-5c0ccc80-80b5-11ea-859a-35d82e26490a.png)
 
 Please see [Lists in reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#lists-and-quote-like-blocks) for detailed descriptions of lists in docstrings.
 
@@ -386,6 +387,8 @@ Two widely used python snippets are:
 * **Usage block:**
 
   Used generally in class docstrings to illustrate the class implementation through code examples and interactive sessions.
+
+  _**Example**_
 
       @classmethod
       def from_date_time_string(cls, datetime_string, leap_year=False):
@@ -404,9 +407,9 @@ Two widely used python snippets are:
               dt = DateTime.from_date_time_string("31 Dec 12:00")
           """
 
-  Html page:
+  _Html page_
 
-  ![image](https://user-images.githubusercontent.com/19495783/79593647-c881ce80-80a9-11ea-98c8-ca198cd6b638.png)
+    ![image](https://user-images.githubusercontent.com/19495783/79593647-c881ce80-80a9-11ea-98c8-ca198cd6b638.png)
 
 * **Dictionary description:**
 
@@ -414,6 +417,8 @@ Two widely used python snippets are:
 
   Note:
   Avoid ending the previous line with a colon to avoid conflicts with Sphinx autodoc generator.
+
+  _**Example**_
 
         @classmethod
         def from_dict(cls, data):
@@ -439,9 +444,9 @@ Two widely used python snippets are:
                 }
             """
 
-  Html page:
+  _Html page_
 
-  ![image](https://user-images.githubusercontent.com/19495783/79592618-388f5500-80a8-11ea-85a2-3406ecb5f0db.png)
+    ![image](https://user-images.githubusercontent.com/19495783/79592618-388f5500-80a8-11ea-85a2-3406ecb5f0db.png)
 
 ### 5.3 Literal block
 There are multiple ways to show syntax-highlighted literal blocks in a docstring:
@@ -449,6 +454,8 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
 * **Using shell directive:**
 
   Using the `.. code-block:: shell` directive followed by an indented literal block and separated from the surrounding paragraphs by blank lines.
+
+  _**Example**_
 
         ...
         This is suitable for nearly all practical purposes and the only cases
@@ -465,15 +472,17 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
         a point lies perfectly on the edge of the polygon so it assesses whether
         ...
 
-  Html page:
+  _Html page_
 
-  ![image](https://user-images.githubusercontent.com/19495783/79589959-3deaa080-80a4-11ea-944b-41c90d266fef.png)
+    ![image](https://user-images.githubusercontent.com/19495783/79589959-3deaa080-80a4-11ea-944b-41c90d266fef.png)
 
   More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
 
 * **Using reST doctest blocks:**
 
   Literal code blocks are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
+
+  _**Example**_
 
       """Ladybug Data Collections.
 
@@ -491,9 +500,9 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
       All Data Collections in this module have the ability to:
       ...
 
-  Html page:
+  _Html page_
 
-  ![image](https://user-images.githubusercontent.com/19495783/79591670-d7b34d00-80a6-11ea-9c65-d53cc66ae01a.png)
+    ![image](https://user-images.githubusercontent.com/19495783/79591670-d7b34d00-80a6-11ea-9c65-d53cc66ae01a.png)
 
   More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
 
@@ -513,14 +522,17 @@ Including external links does note require any special formatting with the excep
     /climate-calculations.html#energyplus-sky-temperature-calculation
             """
 
-Html page:
+_Html page_
 
-![image](https://user-images.githubusercontent.com/19495783/79588077-6a50ed80-80a1-11ea-9e24-76ea0723a94d.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79588077-6a50ed80-80a1-11ea-9e24-76ea0723a94d.png)
 
 (*) Against google recommendation: https://google.github.io/styleguide/pyguide.html#32-line-length
 
+
 ### 5.5 Notes
 When adding notes such as references using the `Note` section header is recommended.
+
+_**Example**_
 
     def zhang_huang_solar(alt, cloud_cover, relative_humidity,
                           dry_bulb_present, dry_bulb_t3_hrs, wind_speed,
@@ -533,9 +545,9 @@ When adding notes such as references using the `Note` section header is recommen
 
         Args:
 
-Html page:
+_Html page_
 
-![image](https://user-images.githubusercontent.com/19495783/79374037-1620fe80-7f25-11ea-9394-216319358de0.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79374037-1620fe80-7f25-11ea-9394-216319358de0.png)
 
 
 ### 5.6 Inline markups
@@ -550,7 +562,7 @@ Since standard reST inline markups may be used inside docstrings:
 
 Note that if asterisks or backquotes appear in running text they could create a conflict with Sphinx autodoc generator and should be escaped with a backslash. 
 
-Example:  
+_Example:  _
 
 `Antimatter is a material that can \'subtract\' volumes from other volumes.`
 
