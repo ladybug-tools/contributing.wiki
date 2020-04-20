@@ -284,7 +284,7 @@ To create a bulleted list:
 * Multi-line items separated by an empty line is recommended.
 * A nested list (such as inside the `Args` section) should be surrounded by blank lines. Items should be indented four spaces from the parent list item.
 
-_**Example 1: Inside a function description:**_
+_**Example 1: Inside a function description**_
 
     @classmethod
     def from_missing_values(cls, is_leap_year=False):
@@ -312,11 +312,13 @@ _**Example 1: Inside a function description:**_
         Args:
             is_leap_year: A boolean to set whether the EPW object is for a leap year.
 
-Html page:
+_Html page_
 
   ![image](https://user-images.githubusercontent.com/19495783/79598044-49909400-80b1-11ea-9ee6-2cca0afca451.png)
 
-_**Example 2: With multi-line items:**_
+
+
+_**Example 2: With multi-line items**_
 
     def validate_analysis_period(self):
         """Get a collection where the header analysis_period aligns with datetimes.
@@ -348,6 +350,7 @@ _Html page_
   ![image](https://user-images.githubusercontent.com/19495783/79599379-5f06bd80-80b3-11ea-9081-a452eb3559bf.png)
 
 
+
 _**Example 3: Nested list**_
 
     ...
@@ -377,7 +380,9 @@ _Html page_
 
   ![image](https://user-images.githubusercontent.com/19495783/79600570-5c0ccc80-80b5-11ea-859a-35d82e26490a.png)
 
+
 Please see [Lists in reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#lists-and-quote-like-blocks) for detailed descriptions of lists in docstrings.
+
 
 ### 5.2 Code-block
 For documents that have to show snippets of code, the `.. code-block:: python` directive is used followed by an indented snippet of code and separated from the surrounding paragraphs by blank lines. 
@@ -410,6 +415,7 @@ Two widely used python snippets are:
   _Html page_
 
     ![image](https://user-images.githubusercontent.com/19495783/79593647-c881ce80-80a9-11ea-98c8-ca198cd6b638.png)
+
 
 * **Dictionary description:**
 
@@ -447,6 +453,7 @@ Two widely used python snippets are:
   _Html page_
 
     ![image](https://user-images.githubusercontent.com/19495783/79592618-388f5500-80a8-11ea-85a2-3406ecb5f0db.png)
+
 
 ### 5.3 Literal block
 There are multiple ways to show syntax-highlighted literal blocks in a docstring:
@@ -562,8 +569,8 @@ Since standard reST inline markups may be used inside docstrings:
 
 Note that if asterisks or backquotes appear in running text they could create a conflict with Sphinx autodoc generator and should be escaped with a backslash. 
 
-_Example:  _
+_Example_
 
-`Antimatter is a material that can \'subtract\' volumes from other volumes.`
+  `Antimatter is a material that can \'subtract\' volumes from other volumes.`
 
 
