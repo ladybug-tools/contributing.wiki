@@ -276,7 +276,7 @@ _Html_
 
 ## 5 Other formatting markups
 
-Additional formatting markup may be used within docstrings in modules, classes and functions. Some of these markups are described below:
+Additional formatting markup can be included at module, class or function-level docstrings. The most widely used markups are explained below.
 
 ### 5.1 List
 To create a bulleted list:
@@ -351,7 +351,7 @@ _Html_
 
 
 
-_**Example 3: Nested list**_
+_**Example 3: As a nested list**_
 
     ...
     Args:
@@ -391,9 +391,9 @@ Two widely used python snippets are:
 
 * **Usage block:**
 
-  Used generally in class docstrings to illustrate the class implementation through code examples and interactive sessions.
+  Used generally in class docstrings to illustrate its use through code examples and interactive sessions.
 
-  _**Example**_
+  _**Example 1**_
 
       @classmethod
       def from_date_time_string(cls, datetime_string, leap_year=False):
@@ -416,6 +416,49 @@ Two widely used python snippets are:
 
     ![image](https://user-images.githubusercontent.com/19495783/79593647-c881ce80-80a9-11ea-98c8-ca198cd6b638.png)
 
+  _**Example 2**_
+
+        @staticmethod
+        def compute_function_aligned(funct, data_collections, data_type, unit):
+            """Compute a function with a list of aligned data collections or individual values.
+
+            Args:
+                funct: A function with a single numerical value as output and one or
+                    more numerical values as input.
+                data_collections: A list with a length equal to the number of arguments
+                    for the function. Items of the list can be either Data Collections
+                    or individual values to be used at each datetime of other collections.
+                data_type: An instance of a Ladybug data type that describes the results
+                    of the funct.
+                unit: The units of the funct results.
+
+            Return:
+                A Data Collection with the results function. If all items in this list of
+                data_collections are individual values, only a single value will be returned.
+
+            Usage:
+
+            .. code-block:: python
+
+                from ladybug.datacollection import HourlyContinuousCollection
+                from ladybug.epw import EPW
+                from ladybug.psychrometrics import humid_ratio_from_db_rh
+                from ladybug.datatype.percentage import HumidityRatio
+
+                epw_file_path = './epws/denver.epw'
+                denver_epw = EPW(epw_file_path)
+                pressure_at_denver = 85000
+                hr_inputs = [denver_epw.dry_bulb_temperature,
+                             denver_epw.relative_humidity,
+                             pressure_at_denver]
+                humid_ratio = HourlyContinuousCollection.compute_function_aligned(
+                    humid_ratio_from_db_rh, hr_inputs, HumidityRatio(), 'fraction')
+                # humid_ratio will be a Data Colleciton of humidity ratios at Denver
+            """
+
+  _Html_
+
+    ![image](https://user-images.githubusercontent.com/19495783/79808665-7d331e80-833c-11ea-9c2c-b4e131ac6498.png)
 
 * **Dictionary description:**
 
