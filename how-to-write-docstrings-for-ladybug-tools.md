@@ -419,10 +419,7 @@ Two widely used python snippets are:
 
 * **Dictionary description:**
 
-  When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below.
-
-  Note:
-  Avoid ending the previous line with a colon to avoid conflicts with Sphinx autodoc generator.
+  When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below. Please note an issue may be triggered with Sphinx autodoc generator when a colon is placed at the end of the Args item description.
 
   _**Example**_
 
@@ -435,7 +432,7 @@ Two widely used python snippets are:
 
             Args:
                 data: A ElectricEquipment dictionary following the format below. (<- a colon
-                      here will affect the html output)
+                      here will affect the html output by sphinx)
 
             .. code-block:: python
 
