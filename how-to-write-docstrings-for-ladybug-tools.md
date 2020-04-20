@@ -27,7 +27,7 @@ In this section, “function” means a method, function, or generator.
 
 A docstring should give enough information to write a call to the function without reading the function’s code. 
 
-Certain aspects of a function should be documented in special sections, listed below. These sections can be omitted in cases where the function’s name and signature are informative enough that it can be aptly described using a one-line docstring. The sections used in a function docstring include a summary line, a description, an args section, and a returns section.
+Certain aspects of a function should be documented in special sections, listed below. These sections can be omitted in cases where the function’s name and signature are informative enough that it can be aptly described using a one-line docstring. The sections used in a function docstring include a summary line, a description, an args section, and a returns section. These sections may include special formatting markups such as lists, code blocks and literals (see section 5: 'Other formatting markups').
  
 
 ### 3.1 Summary line
@@ -37,18 +37,10 @@ A one line string literal followed by a blank line using the following guideline
 * In multi-line docstrings the summary line may be on the same line as the opening quotes (""") or on the next line. 
 * When specifying default values in this section use 'Default is x' instead of 'Default: x'. Colons are used in other formatting elements inside sphinx autodoc builder and may affect the generated format of the line.
 
-Example:
-
-
 
 ### 3.2 Description
 
-Separated from the summary line with a blank line, this section includes: 
-* A more elaborate description that may extend multiple lines. 
-* May include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
-
-Example:
-
+Separated from the summary line with a blank line, this section includes a more elaborate description that may extend multiple lines. 
 
 
 
@@ -59,10 +51,6 @@ If your function includes attributes, they should be documented here in an `Args
 * List each argument by name. 
 * A description should follow the name, and be separated by a colon and a space. If the description is too long to fit on a single 80-character line, use a hanging indent of four spaces (be consistent with the rest of the file). 
 * The description should include required type(s).
-* Argument descriptions may include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
-
-Example:
-
 
 
 ### 3.4 Returns
@@ -71,17 +59,13 @@ Describe the type and semantics of the return value. If the return value is a tu
 
 * **Single return with description and without variable name:**
 
-   If description is a multi-liner, lines use same indenting as first line. https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
+   If description is a multi-liner, lines use same indenting as first line.
  
-   Example:
-
 
 
 * **Single return with description and with variable name:**
 
    Use _variable_name -- Description_ format. If description is a multi-liner, lines have same indenting as first line.
-
-   Example:
 
 
 
@@ -94,8 +78,17 @@ Describe the type and semantics of the return value. If the return value is a tu
    * In single-line descriptions use _return_name -- Description_ format.
    * Multi-line descriptions should be placed in a separate line with a hanging indent of four spaces.
 
-   Example:
-   https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face.html#ladybug_geometry.geometry3d.face.Face3D.extract_rectangle
+
+### 3.5 Examples of function docstrings
+
+*Example 1: Single return with description and without variable name*
+
+
+https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
+
+*Example 2: Multiple returns*
+
+https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face.html#ladybug_geometry.geometry3d.face.Face3D.extract_rectangle
 
 
 
@@ -106,6 +99,7 @@ Classes should have a docstring below the class definition describing the class.
 Certain aspects of a class should be documented in special sections as follows: 
 * If your class has public attributes, they should be documented here in an `Args` section and excluded from the `__init__` method. 
 * If your class has public properties, they should be documented here in an `Properties` section.
+* May include special formatting markups such as lists, code blocks and literals (see section 5: 'Other formatting markups').
 
 
 ### 4.1 Summary line
@@ -117,12 +111,7 @@ A one line string literal followed by a blank line using the following guideline
 
 ### 4.2 Description
 
-Separated from the summary line with a blank line, this section includes: 
-* A more elaborate description that may extend multiple lines. 
-* May include special formatting elements such as lists, code blocks and literals (see section 5: 'Other formatting markups').
-
-Example:
-
+Separated from the summary line with a blank line, this section includes a more elaborate description that may extend multiple lines.
 
 
 ### 4.3 Args
@@ -138,13 +127,21 @@ List the class public properties below the `Properties` section header as follow
 * If the class in inherited from another class, include also the parent's class public properties.
 
 
-
-
-
-
-### 4.4 Examples of class docstring
+### 4.5 Examples of class docstrings
 
 **Example 1**
+
+    class AlignmentTypes(object):
+        """Enumeration of text alignment types."""
+
+Html page
+
+  ![image](https://user-images.githubusercontent.com/19495783/79777141-d1baa780-8304-11ea-8035-8e125b7c4384.png)
+
+
+
+
+**Example 2**
 
     class Date(date):
         """Ladybug Date.
@@ -169,7 +166,7 @@ Html page
 
 
 
-**Example 2**
+**Example 3**
 
     class Brighttext(Pattern):
         """Radiance Brighttext Pattern.
@@ -225,7 +222,7 @@ Html page
 
 
 
-**Example 3**
+**Example 4**
 
     class SimulationOutput(object):
         """Object to hold EnergyPlus simulation outputs.
@@ -272,6 +269,10 @@ Html page
 Html page
 
   ![image](https://user-images.githubusercontent.com/19495783/79775187-e3e71680-8301-11ea-812e-af2d6a7d2a3d.png)
+
+
+
+
 
 ## 5 Other formatting markups
 
