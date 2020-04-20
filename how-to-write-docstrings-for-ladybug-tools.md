@@ -46,7 +46,7 @@ Separated from the summary line with a blank line, this section includes a more 
 
 ### 3.3 Args
 
-If your function includes attributes, they should be documented here in an `Args` section using the following guidelines:
+If your function includes attributes, they should be documented here in the `Args` section using the following guidelines:
 
 * List each argument by name. 
 * A description should follow the name, and be separated by a colon and a space. If the description is too long to fit on a single 80-character line, use a hanging indent of four spaces (be consistent with the rest of the file). 
