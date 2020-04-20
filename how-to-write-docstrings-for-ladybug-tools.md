@@ -518,6 +518,8 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
 
 Including external links does note require any special formatting with the exception of URLs that extend beyond the maximum line length limit. A backlash('\\') can be used in those cases to split the address in two lines. Note there is no indentation in the second line.(*)
 
+_**Example**_
+
         @property
         def sky_temperature(self):
             """Return annual Sky Temperature as a Ladybug Data Collection.
