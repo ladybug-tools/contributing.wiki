@@ -96,7 +96,7 @@ https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face
 
 Classes should have a docstring below the class definition describing the class. 
 
-Certain aspects of a class should be documented in special sections as follows: 
+Certain aspects of a class should be documented in special sections (listed below) following these guidelines: 
 * If your class has public attributes, they should be documented here in an `Args` section and excluded from the `__init__` method. 
 * If your class has public properties, they should be documented here in an `Properties` section.
 * May include special formatting markups such as lists, code blocks and literals (see section 5: 'Other formatting markups').
