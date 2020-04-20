@@ -391,7 +391,7 @@ Two widely used python snippets are:
 
 * **Usage block:**
 
-  Used generally in class docstrings to illustrate its use through code examples and interactive sessions.
+  Used generally in class and function docstrings to illustrate their use through code examples and interactive sessions.
 
   _**Example 1**_
 
