@@ -114,15 +114,12 @@ A one line string literal followed by a blank line using the following guideline
 * If this is a one-line docstring the closing quotes are on the same line as the opening quotes.
 * In multi-line docstrings the summary line may be on the same line as the opening quotes (""") or on the next line. 
 
-Example:
-
-
 
 ### 4.2 Description
 
 Separated from the summary line with a blank line, this section includes: 
 * A more elaborate description that may extend multiple lines. 
-* May include special formatting elements such as lists, code blocks and literals (see 'Docstring special elements').
+* May include special formatting elements such as lists, code blocks and literals (see section 5: 'Other formatting markups').
 
 Example:
 
@@ -140,14 +137,145 @@ List the class public properties below the `Properties` section header as follow
 * Only the property name should be listed, no description or property type should be included. 
 * If the class in inherited from another class, include also the parent's class public properties.
 
-Example:
 
 
 
+
+
+### 4.4 Examples of class docstring
+
+**Example 1**
+
+    class Date(date):
+        """Ladybug Date.
+ 
+        Args:
+            month: A value for month between 1-12. Defualt: 1.
+            day: A value for day between 1-31. Defualt: 1.
+            leap_year: A boolean to indicate if date is for a leap year. Default: False.
+
+        Properties:
+            * day
+            * doy
+            * leap_year
+            * month
+            * year
+        """
+
+Html page
+
+  ![image](https://user-images.githubusercontent.com/19495783/79774038-417a6380-8300-11ea-8f73-6de62cbfe38c.png)
+
+
+
+
+**Example 2**
+
+    class Brighttext(Pattern):
+        """Radiance Brighttext Pattern.
+
+        Brighttext is like colortext, but the writing is monochromatic.
+
+        .. code-block:: shell
+
+            mod brighttext id
+            2 fontfile textfile
+            0
+            11+
+                    Ox Oy Oz
+                    Rx Ry Rz
+                    Dx Dy Dz
+                    foreground background
+                    [spacing]
+
+        or:
+
+        .. code-block:: shell
+
+            mod brighttext id
+            2+N fontfile . This is a line with N words ...
+            0
+            11+
+                    Ox Oy Oz
+                    Rx Ry Rz
+                    Dx Dy Dz
+                    foreground background
+                    [spacing]
+
+        By default, a uniform spacing algorithm is used that guarantees every character will
+        appear in a precisely determined position. Unfortunately, such a scheme results in
+        rather unattractive and difficult to read text with most fonts. The optional spacing
+        value defines the distance between characters for proportional spacing. A positive
+        value selects a spacing algorithm that preserves right margins and indentation, but
+        does not provide the ultimate in proportionally spaced text. A negative value insures
+        that characters are properly spaced, but the placement of words then varies
+        unpredictably. The choice depends on the relative importance of spacing versus
+        formatting. When presenting a section of formatted text, a positive spacing value is
+        usually preferred. A single line of text will often be accompanied by a negative
+        spacing value. A section of text meant to depict a picture, perhaps using a special
+        purpose font such as hexbit4x1.fnt, calls for uniform spacing. Reasonable magnitudes
+        for proportional spacing are between 0.1 (for tightly spaced characters) and 0.3 (for
+        wide spacing).
+        """
+
+Html page
+
+  ![image](https://user-images.githubusercontent.com/19495783/79775802-c6667c80-8302-11ea-98b8-670c216a4a2d.png)
+
+
+
+
+**Example 3**
+
+    class SimulationOutput(object):
+        """Object to hold EnergyPlus simulation outputs.
+
+
+        Args:
+            outputs: A list of EnergyPlus output names as strings, which are requested
+                from the simulation. If None, no outputs will be requested.
+                Note that this object does not check whether the outputs exist
+                within the EnergyPlus IDD or are request-able from a given Model.
+                (eg. ['Zone Ideal Loads Supply Air Total Cooling Energy']).
+                Default: None.
+            reporting_frequency: Text for the frequency at which the outputs
+                are reported. Default: 'Hourly'.
+                Choose from the following:
+
+                * Annual
+                * Monthly
+                * Daily
+                * Hourly
+                * Timestep
+
+            include_sqlite: Boolean to note whether a SQLite report should be
+                generated from the simulation, which contains all of the outputs and
+                summary_reports. Default: True.
+            include_html: Boolean to note whether an HTML report should be generated
+                from the simulation, which contains all of the summary_reports.
+                Default: False.
+            summary_reports: An array of EnergyPlus summary report names as strings.
+                An empty list or None will result in no summary reports.
+                Default: ('AllSummary',). See the Input Output Reference SummaryReports
+                section for a full list of all reports that can be requested.
+                (https://bigladdersoftware.com/epx/docs/9-1/input-output-reference/\
+    output-table-summaryreports.html#outputtablesummaryreports).
+
+        Properties:
+            * outputs
+            * reporting_frequency
+            * include_sqlite
+            * include_html
+            * summary_reports
+        """
+
+Html page
+
+  ![image](https://user-images.githubusercontent.com/19495783/79775187-e3e71680-8301-11ea-812e-af2d6a7d2a3d.png)
 
 ## 5 Other formatting markups
 
-Additional formatting may be used within docstrings in modules, classes and/or functions. Some of these are described below:
+Additional formatting markup may be used within docstrings in modules, classes and functions. Some of these markups are described below:
 
 ### 5.1 List
 To create a bulleted list:
@@ -371,7 +499,7 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
 
 ### 5.4 External links
 
-Including external links does note require any special formatting with the exception of URLs that extend beyond the maximum line length limit. A backlash('\') can be used in those cases to split the address in two lines. Note there is no indentation in the second line.(*)
+Including external links does note require any special formatting with the exception of URLs that extend beyond the maximum line length limit. A backlash('\\') can be used in those cases to split the address in two lines. Note there is no indentation in the second line.(*)
 
         @property
         def sky_temperature(self):
@@ -419,6 +547,10 @@ Since standard reST inline markups may be used inside docstrings:
 * back quotes: \`\`text\`\` for code samples.
 
 
-Note that if asterisks or backquotes appear in running text they could create a conflict with Sphinx autodoc generator and should be escaped with a backslash. Example:  `Antimatter is a material that can \'subtract\' volumes from other volumes.`
+Note that if asterisks or backquotes appear in running text they could create a conflict with Sphinx autodoc generator and should be escaped with a backslash. 
+
+Example:  
+
+`Antimatter is a material that can \'subtract\' volumes from other volumes.`
 
 
