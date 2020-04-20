@@ -15,7 +15,7 @@ Many of the sections guidelines are extracted from the reStructuredText (reST) m
 
 ## 2 Modules
 
-Files should start with a docstring describing the contents and usage of the module.
+Files should start with a docstring describing the contents and usage of the module. Even though no specific sections are required in module docstrings, it may include special formatting markups such as lists, code blocks and literals (see section 5: 'Other formatting markups'). 
 
 Example:
 
