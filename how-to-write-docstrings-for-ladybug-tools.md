@@ -72,23 +72,126 @@ Describe the type and semantics of the return value. If the return value is a tu
 * **Multiple returns  (tuples / lists / dictionaries):**
 
    Each of the return items should be listed with their names and follow the formatting guidelines below:
-   * In the first line specify the type of data structure and number of elements that it contains. Omit the use a colon at the end of the line to avoid conflicts with Sphinx autodoc generator.
+   * In the first line specify the type of data structure and number of elements that it contains. Is impotant to omit the  colon (':') at the end of the line to avoid conflicts with Sphinx autodoc generator.
    * Each return item should have a name.
    * Each item starts with dash symbol ('-') followed by three spaces and item name. 
    * In single-line descriptions use _return_name -- Description_ format.
    * Multi-line descriptions should be placed in a separate line with a hanging indent of four spaces.
 
 
+
+
+
+
 ### 3.5 Examples of function docstrings
 
-***Example 1: Single return with description and without variable name***
+***Example 1: Single line summary with default value***
 
+    @property
+    def radius(self):
+        """Sphere radius as a number. Default is 10."""
+        return self._radius
 
-https://www.ladybug.tools/ladybug-geometry/docs/_modules/ladybug_geometry/geometry3d/face.html#Face3D.sub_faces_by_ratio_rectangle
+_Html_
 
-***Example 2: Multiple returns***
+  ![image](https://user-images.githubusercontent.com/19495783/79896655-a2746b00-83d6-11ea-9b5d-ab5abba8e520.png)
 
-https://www.ladybug.tools/ladybug-geometry/docs/ladybug_geometry.geometry3d.face.html#ladybug_geometry.geometry3d.face.Face3D.extract_rectangle
+***
+
+***Example 2: Single return with description and without variable name***
+
+    def sub_faces_by_ratio_rectangle(self, ratio, tolerance):
+        """Get a list of faces with a combined area equal to the ratio times this face area.
+
+        This function is virtually equivalent to the sub_faces_by_ratio method
+        but a check will be performed to see if any rectangles can be pulled out
+        of this face's geometry. This tends to make the result a bit cleaner,
+        especially for concave faces that have rectangles (like L-shaped faces).
+
+        Args:
+            ratio: A number between 0 and 1 for the ratio between the area of
+                the sub faces and the area of this face.
+            tolerance: The maximum difference between point values for them to be
+                considered a part of a rectangle.
+
+        Returns:
+            A list of Face3D objects for sub faces. If there is a rectangle in this
+            shape, the scaled rectangle will be the first item in this list.
+        """
+
+_Html_
+
+  ![image](https://user-images.githubusercontent.com/19495783/79894402-62f84f80-83d3-11ea-977d-e162e1eb8bfb.png)
+
+***
+
+***Example 3: Single return with description and with variable name***
+
+    def calc_sky_temperature(horiz_ir, source_emissivity=1):
+        """Calculate sky temperature in Celcius.
+
+        See EnergyPlus Enrineering Reference for more information:
+        https://bigladdersoftware.com/epx/docs/8-9/engineering-reference/
+        climate-calculations.html#energyplus-sky-temperature-calculation
+
+        Args:
+            horiz_ir: A float value that represents horizontal infrared radiation
+                intensity in W/m2.
+            source_emissivity: A float value between 0 and 1 indicating the emissivity
+                 of the heat source that is radiating to the sky. Default is 1 for
+                 most outdoor surfaces.
+
+        Returns:
+            sky_temp -- A sky temperature value in C.
+    """
+
+_Html_
+
+  ![image](https://user-images.githubusercontent.com/19495783/79897421-b66c9c80-83d7-11ea-89c0-a1d2b47ceaf6.png)
+
+***
+
+***Example 4: Multiple returns***
+
+    def extract_rectangle(self, tolerance):
+        """Extract top and bottom line segments of a rectangle within this Face.
+
+        This method will only return geometry if:
+
+        1)  There are no holes in the face.
+
+        2)  The face is not parallel to the World XY plane.
+
+        3)  There are two parallel edges to this face, which are either
+            oriented horizontally or vertically.
+
+        4)  There must be enough overlap between these edges for a rectangle
+            to be drawn between them.
+
+        If this Face does not satisfy this criteria, None will be returned.
+
+        Args:
+            tolerance: The maximum difference between point values for them to be
+                considered a part of a rectangle.
+
+        Returns:
+            A tuple with three elements
+
+            -   bottom_edge: A LineSegment3D representing the bottom of the rectangle.
+
+            -   top_edge: A LineSegment3D representing the top of the rectangle.
+
+            -   other_faces:
+                A list of Face3D objects for the parts of this face not
+                included in the rectangle. The length of this list will be between
+                0 (if this face is already rectangular) and 2 (if there are non-
+                rectangular geometries on either side of the rectangle.)
+        """
+
+_Html_
+
+  ![image](https://user-images.githubusercontent.com/19495783/79894779-f6318500-83d3-11ea-95a3-88d1a2835777.png)
+
 
 
 
@@ -138,8 +241,7 @@ _Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79777141-d1baa780-8304-11ea-8035-8e125b7c4384.png)
 
-
-
+***
 
 _**Example 2**_
 
@@ -163,8 +265,7 @@ _Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79774038-417a6380-8300-11ea-8f73-6de62cbfe38c.png)
 
-
-
+***
 
 _**Example 3**_
 
@@ -219,8 +320,7 @@ _Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79775802-c6667c80-8302-11ea-98b8-670c216a4a2d.png)
 
-
-
+***
 
 _**Example 4**_
 
@@ -316,7 +416,7 @@ _Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79598044-49909400-80b1-11ea-9ee6-2cca0afca451.png)
 
-
+***
 
 _**Example 2: With multi-line items**_
 
@@ -349,7 +449,7 @@ _Html_
 
   ![image](https://user-images.githubusercontent.com/19495783/79599379-5f06bd80-80b3-11ea-9081-a452eb3559bf.png)
 
-
+***
 
 _**Example 3: As a nested list**_
 
@@ -385,15 +485,13 @@ Please see [Lists in reStructuredText](https://www.sphinx-doc.org/en/master/usag
 
 
 ### 5.2 Code-block
-For documents that have to show snippets of code, the `.. code-block:: python` directive is used followed by an indented snippet of code and separated from the surrounding paragraphs by blank lines. 
+For documents that have to show snippets of code, the `.. code-block:: python` directive is used followed by an indented snippet of code and separated from the surrounding paragraphs by blank lines. Two widely used python snippets are _Usage block_ and _Dictionary description_.
 
-Two widely used python snippets are:
 
-* **Usage block:**
 
-  Used generally in class and function docstrings to illustrate their use through code examples and interactive sessions.
+_**Example 1: Usage Block**_
 
-  _**Example 1**_
+Used generally in class and function docstrings to illustrate their use through code examples and interactive sessions.
 
       @classmethod
       def from_date_time_string(cls, datetime_string, leap_year=False):
@@ -412,11 +510,13 @@ Two widely used python snippets are:
               dt = DateTime.from_date_time_string("31 Dec 12:00")
           """
 
-  _Html_
+_Html_
 
-    ![image](https://user-images.githubusercontent.com/19495783/79593647-c881ce80-80a9-11ea-98c8-ca198cd6b638.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79593647-c881ce80-80a9-11ea-98c8-ca198cd6b638.png)
 
-  _**Example 2**_
+***
+
+_**Example 2: Usage Block**_
 
         @staticmethod
         def compute_function_aligned(funct, data_collections, data_type, unit):
@@ -456,15 +556,15 @@ Two widely used python snippets are:
                 # humid_ratio will be a Data Colleciton of humidity ratios at Denver
             """
 
-  _Html_
+_Html_
 
-    ![image](https://user-images.githubusercontent.com/19495783/79808665-7d331e80-833c-11ea-9c2c-b4e131ac6498.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79808665-7d331e80-833c-11ea-9c2c-b4e131ac6498.png)
 
-* **Dictionary description:**
+***
 
-  When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below. Please note an issue may be triggered with Sphinx autodoc generator when a colon is placed at the end of the Args item description.
+_**Example 3: Dictionary description**_
 
-  _**Example**_
+When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below. Please note an issue may be triggered with Sphinx autodoc generator when a colon is placed at the end of the Args item description.
 
         @classmethod
         def from_dict(cls, data):
@@ -490,9 +590,9 @@ Two widely used python snippets are:
                 }
             """
 
-  _Html_
+_Html_
 
-    ![image](https://user-images.githubusercontent.com/19495783/79592618-388f5500-80a8-11ea-85a2-3406ecb5f0db.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79592618-388f5500-80a8-11ea-85a2-3406ecb5f0db.png)
 
 
 ### 5.3 Literal block
