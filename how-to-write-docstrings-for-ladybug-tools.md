@@ -384,6 +384,8 @@ To create a bulleted list:
 * Multi-line items separated by an empty line is recommended.
 * A nested list (such as inside the `Args` section) should be surrounded by blank lines. Items should be indented four spaces from the parent list item.
 
+Please see [Lists in reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#lists-and-quote-like-blocks) for detailed descriptions of lists in docstrings.
+
 _**Example 1: Inside a function description**_
 
     @classmethod
@@ -481,7 +483,7 @@ _Html_
   ![image](https://user-images.githubusercontent.com/19495783/79600570-5c0ccc80-80b5-11ea-859a-35d82e26490a.png)
 
 
-Please see [Lists in reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#lists-and-quote-like-blocks) for detailed descriptions of lists in docstrings.
+
 
 
 ### 5.2 Code-block
