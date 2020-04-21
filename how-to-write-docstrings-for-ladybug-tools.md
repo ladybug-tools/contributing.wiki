@@ -710,11 +710,5 @@ Standard reST inline markups listed below may be used inside docstrings:
 
 Note that if asterisks, quotes or backquotes appear in running text they could create a conflict with Sphinx autodoc generator and should be escaped with a backslash as shown below: 
 
-
 _Antimatter is a material that can \\'subtract\\' volumes from other volumes._ 
-
-Will render in html as: 
-
-`Antimatter is a material that can 'subtract' volumes from other volumes.`
-
 
