@@ -489,7 +489,7 @@ For documents that have to show snippets of code, the `.. code-block:: python` d
 
 
 
-_**Example 1: Usage Block**_
+_**Example 1: Usage block single line**_
 
 Used generally in class and function docstrings to illustrate their use through code examples and interactive sessions.
 
@@ -516,7 +516,7 @@ _Html_
 
 ***
 
-_**Example 2: Usage Block**_
+_**Example 2: Usage block multi-line**_
 
         @staticmethod
         def compute_function_aligned(funct, data_collections, data_type, unit):
