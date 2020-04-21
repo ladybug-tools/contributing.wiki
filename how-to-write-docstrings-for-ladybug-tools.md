@@ -98,7 +98,7 @@ _Html_
 
 ***
 
-***Example 2: Single return with description and without variable name***
+***Example 2: Description / Args / Single return with description and no variable name***
 
     def sub_faces_by_ratio_rectangle(self, ratio, tolerance):
         """Get a list of faces with a combined area equal to the ratio times this face area.
@@ -125,7 +125,7 @@ _Html_
 
 ***
 
-***Example 3: Single return with description and with variable name***
+***Example 3: Description / Args / Single return with description and with variable name***
 
     def calc_sky_temperature(horiz_ir, source_emissivity=1):
         """Calculate sky temperature in Celcius.
@@ -151,7 +151,7 @@ _Html_
 
 ***
 
-***Example 4: Multiple returns***
+***Example 4: Description / Args / Multiple returns***
 
     def extract_rectangle(self, tolerance):
         """Extract top and bottom line segments of a rectangle within this Face.
