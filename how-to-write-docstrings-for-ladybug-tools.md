@@ -300,7 +300,7 @@ _Html_
 
 ***
 
-_**Example 3: Description with code-block (See section 5: 'Other formatting markups')**_
+_**Example 3: Description with code-block**_
 
     class Brighttext(Pattern):
         """Radiance Brighttext Pattern.
@@ -355,7 +355,7 @@ _Html_
 
 ***
 
-_**Example 4: Args with list (See section 5: 'Other formatting markups')**_
+_**Example 4: Args with list**_
 
     class SimulationOutput(object):
         """Object to hold EnergyPlus simulation outputs.
