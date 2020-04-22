@@ -635,9 +635,9 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
 
 #### 5.3.1 Using shell directive
 
-  Using the `.. code-block:: shell` directive followed by an indented literal block and separated from the surrounding paragraphs by blank lines.
+Using the `.. code-block:: shell` directive followed by an indented literal block and separated from the surrounding paragraphs by blank lines.
 
-  _**Example**_
+_**Example**_
 
         ...
         This is suitable for nearly all practical purposes and the only cases
@@ -654,17 +654,17 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
         a point lies perfectly on the edge of the polygon so it assesses whether
         ...
 
-  _Html_
+_Html_
 
-    ![image](https://user-images.githubusercontent.com/19495783/79589959-3deaa080-80a4-11ea-944b-41c90d266fef.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79589959-3deaa080-80a4-11ea-944b-41c90d266fef.png)
 
-  More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
+More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
 
 #### 5.3.2 Using reST doctest blocks
 
-  Literal blocks are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
+Literal blocks are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
 
-  _**Example**_
+_**Example**_
 
       """Ladybug Data Collections.
 
@@ -682,11 +682,11 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
       All Data Collections in this module have the ability to:
       ...
 
-  _Html_
+_Html_
 
-    ![image](https://user-images.githubusercontent.com/19495783/79591670-d7b34d00-80a6-11ea-9c65-d53cc66ae01a.png)
+  ![image](https://user-images.githubusercontent.com/19495783/79591670-d7b34d00-80a6-11ea-9c65-d53cc66ae01a.png)
 
-  More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
+More information on reST doctest blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-literal-blocks).
 
 
 ### 5.4 External links
