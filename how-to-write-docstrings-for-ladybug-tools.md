@@ -60,7 +60,7 @@ In this section, “function” means a method, function, or generator.
 
 A docstring should give enough information to write a call to the function without reading the function’s code. 
 
-Certain aspects of a function should be documented in special sections, listed below. These sections can be omitted in cases where the function’s name and signature are informative enough that it can be aptly described using a one-line docstring. The sections used in a function docstring include a summary line, a description, an args section, and a returns section. These sections may include special formatting markups such as lists, code blocks and literals (see section 5: 'Other formatting markups').
+Certain aspects of a function should be documented in special sections. These sections can be omitted in cases where the function’s name and signature are informative enough that it can be aptly described using a one-line docstring. The sections used in a function docstring include a summary line, a description, an _Args_ section, and a _Returns_ section. These sections may include special formatting markups such as lists, code blocks and literals (see section 5: 'Other formatting markups').
  
 
 ### 3.1 Summary line
@@ -68,7 +68,7 @@ Certain aspects of a function should be documented in special sections, listed b
 A one line string literal followed by a blank line using the following guidelines:
 * If this is a one-line docstring the closing quotes are on the same line as the opening quotes.
 * In multi-line docstrings the summary line may be on the same line as the opening quotes (""") or on the next line. 
-* When specifying default values in this section use 'Default is x' instead of 'Default: x'. Colons are used in other formatting elements inside sphinx autodoc builder and may affect the generated format of the line.
+* When specifying default values in this section use `Default is x` instead of `Default: x`. Colons are used in other formatting elements inside Sphinx and may affect the generated format of the line.
 
 
 ### 3.2 Description
@@ -235,7 +235,7 @@ Classes should have a docstring below the class definition describing the class.
 Certain aspects of a class should be documented in special sections (listed below) following these guidelines: 
 * If your class has public attributes, they should be documented here in an `Args` section and excluded from the `__init__` method. 
 * If your class has public properties, they should be documented here in an `Properties` section.
-* May include special formatting markups such as lists, code blocks and literals (see section 5: 'Other formatting markups').
+* The sections may include special formatting markups such as lists, code blocks and literals (see section 5: 'Other formatting markups').
 
 
 ### 4.1 Summary line
