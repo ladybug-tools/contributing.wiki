@@ -520,7 +520,7 @@ _Html_
 
 
 ### 5.2 Code-block
-For documents that have to show snippets of code, the `.. code-block:: python` directive is used followed by an indented snippet of code and separated from the surrounding paragraphs by blank lines. Two widely used python snippets in ladybug tools libraries are _Usage block_ and _Dictionary description_.
+For documents that have to show snippets of code, the `.. code-block:: python` directive is used followed by an indented snippet of code and separated from the surrounding paragraphs by blank lines. Two widely used python snippets inside ladybug tools libraries are _Usage block_ and _Dictionary description_.
 
 
 
