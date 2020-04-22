@@ -90,19 +90,19 @@ If your function includes attributes, they should be documented here in the `Arg
 
 Describe the type and semantics of the return value. If the return value is a tuple, list or dictionary, describe each of its items. The format of this section depends on the return type. 
 
-* **Single return with description and without variable name:**
+#### 3.4.1 Single return with description and without variable name
 
    If description is a multi-liner, lines use same indenting as first line.
  
 
 
-* **Single return with description and with variable name:**
+#### 3.4.2 Single return with description and with variable name
 
    Use _variable_name -- Description_ format. If description is a multi-liner, lines have same indenting as first line.
 
 
 
-* **Multiple returns  (tuples / lists / dictionaries):**
+#### 3.4.3 Multiple returns  (tuples / lists / dictionaries)
 
    Each of the return items should be listed with their names and follow the formatting guidelines below:
    * In the first line specify the type of data structure and number of elements that it contains. Is impotant to omit the  colon (':') at the end of the line to avoid conflicts with Sphinx autodoc generator.
@@ -633,7 +633,7 @@ _Html_
 ### 5.3 Literal block
 There are multiple ways to show syntax-highlighted literal blocks in a docstring:
 
-* **Using shell directive:**
+#### 5.3.1 Using shell directive
 
   Using the `.. code-block:: shell` directive followed by an indented literal block and separated from the surrounding paragraphs by blank lines.
 
@@ -660,7 +660,7 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
 
   More information on code-blocks [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block).
 
-* **Using reST doctest blocks:**
+#### 5.3.2 Using reST doctest blocks
 
   Literal blocks are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
 
