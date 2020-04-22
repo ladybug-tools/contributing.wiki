@@ -599,7 +599,7 @@ _Html_
 
 _**Example 3: Dictionary description**_
 
-When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below. Please note an issue may be triggered with Sphinx autodoc generator when a colon is placed at the end of the Args item description.
+When specifying a dictionary as a function argument it is good practice to show an example of the dictionary data structure in a code-block with the format below. Please note an issue may be triggered with Sphinx autodoc generator when a colon is placed at the end of the argument description.
 
         @classmethod
         def from_dict(cls, data):
