@@ -524,7 +524,7 @@ For documents that have to show snippets of code, the `.. code-block:: python` d
 
 
 
-_**Example 1: Usage block single line**_
+_**Example 1: Usage block - single line**_
 
 Used generally in class and function docstrings to illustrate their use through code examples and interactive sessions.
 
@@ -551,7 +551,7 @@ _Html_
 
 ***
 
-_**Example 2: Usage block multi-line**_
+_**Example 2: Usage block - multi-line**_
 
         @staticmethod
         def compute_function_aligned(funct, data_collections, data_type, unit):
@@ -691,7 +691,7 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
 
 ### 5.4 External links
 
-Including external links does note require any special formatting with the exception of URLs that extend beyond the maximum line length limit. A backlash('\\') can be used in those cases to split the address in two lines. Note there is no indentation in the second line.(*)
+Including external links does not require any special formatting with the exception of URLs that extend beyond the maximum line length limit. A backlash('\\') can be used in those cases to split the address in two lines. Note there is no indentation in the second line.(*)
 
 _**Example**_
 
