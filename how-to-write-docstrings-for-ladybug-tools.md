@@ -252,12 +252,12 @@ Separated from the summary line with a blank line, this section includes a more 
 
 ### 4.3 Args
 
-The class `Args` section follows the same formatting as a function's Args section.
+The class `Args` section follows the same formatting as a function's Args section (See section 3.3).
 
 
 ### 4.4 Properties
 
-List the class public properties below the `Properties` section header as follows:
+List the class public properties under the `Properties` section header as follows:
 * Use a hanging indent of four spaces and place an asterisk at the start of each property item.
 * Only the property name should be listed, no description or property type should be included. 
 * If the class in inherited from another class, include also the parent's class public properties.
@@ -300,7 +300,7 @@ _Html_
 
 ***
 
-_**Example 3: Description with code-block**_
+_**Example 3: Description with code-block markup**_
 
     class Brighttext(Pattern):
         """Radiance Brighttext Pattern.
@@ -355,7 +355,7 @@ _Html_
 
 ***
 
-_**Example 4: Args with list**_
+_**Example 4: Args with list markup**_
 
     class SimulationOutput(object):
         """Object to hold EnergyPlus simulation outputs.
