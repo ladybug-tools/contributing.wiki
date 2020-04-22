@@ -662,7 +662,7 @@ There are multiple ways to show syntax-highlighted literal blocks in a docstring
 
 * **Using reST doctest blocks:**
 
-  Literal code blocks are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
+  Literal blocks are introduced by ending a paragraph with the special marker `::`. The literal block must be indented and separated from the surrounding paragraphs by blank lines.
 
   _**Example**_
 
