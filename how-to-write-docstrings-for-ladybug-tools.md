@@ -1,7 +1,7 @@
 
 ## 1 Overview
 
-A docstring is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the __doc__ special attribute of that object and are also extracted by software tools such as Sphinx to generate a documentation of a library. These software tools require specific conventions and guidelines to process the docstrings properly, so following them will get you the best results. 
+A docstring is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the __doc__ special attribute of that object and may also extracted by software tools such as Sphinx to generate a documentation of a library. These software tools require specific conventions and guidelines to process the docstrings properly, so following them will get you the best results. 
 
 Basic docstring guidelines:
 * For consistency, always use """triple double quotes""" around docstrings even though the string fits on one line. This makes it easy to later expand it.
