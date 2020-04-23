@@ -230,7 +230,7 @@ _Html_
 
 ## 4 Classes
 
-Classes should have a docstring below their class definition describing the class. 
+Classes should have a docstring below their definition describing the class. 
 
 Certain aspects of a class should be documented in special sections (listed below) following these guidelines: 
 * If your class has public attributes, they should be documented here in the `Args` section and excluded from the `__init__` method. 
